@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>05_INV_UKPMS Manual_02_05v08</title>
+<style>
+:root{color-scheme:light;--ink:#17212b;--muted:#586777;--line:#d5dde5;--paper:#fff;--wash:#f3f6f9;--accent:#155b82}
+*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1060px;margin:0 auto;padding:32px 24px 64px}header{padding:24px 0;border-bottom:1px solid var(--line);margin-bottom:28px}
+h1{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.25;margin:0 0 8px;overflow-wrap:anywhere}
+.meta{color:var(--muted);font-size:.9rem}.toc{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:18px 22px;margin:24px 0}
+.toc h2{font-size:1.05rem;margin:0 0 8px}.toc ul{margin:0;padding-left:22px;columns:2;column-gap:32px}.toc li{break-inside:avoid}
+a{color:var(--accent);text-underline-offset:2px}.document-intro,.content-section{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:26px 30px;margin:20px 0;scroll-margin-top:16px}
+.content-section h3{font-size:1.08rem;line-height:1.45;margin:22px 0 10px;padding-left:12px;border-left:3px solid var(--accent)}
+.content-section h2{font-size:1.3rem;line-height:1.4;margin:0 0 18px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.secondary-heading{font-size:1.12rem;line-height:1.45;margin:24px 0 8px;padding-left:12px;border-left:3px solid var(--accent)}
+.caption{margin:8px 0 16px;text-align:center;color:var(--muted);font-size:.92rem;font-weight:600;line-height:1.45}
+.caption-marker{color:var(--accent);font-weight:700}
+.toc li.subheading-link{margin-left:1rem;font-size:.95em}
+.text-table tr:first-child td{background:#e8eef3;font-weight:650}
+.content-line{margin:0 0 .55rem;white-space:pre-wrap;overflow-wrap:anywhere}.text-table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:.95rem}
+.text-table td{border:1px solid var(--line);padding:7px 10px;vertical-align:top;white-space:pre-wrap;overflow-wrap:anywhere}
+.original{margin-top:24px;font-size:.9rem;color:var(--muted)}
+@media(max-width:650px){.content-section h3,.secondary-heading{font-size:1rem;margin-top:18px}.caption{font-size:.88rem}main{padding:18px 12px 40px}.document-intro,.content-section{padding:18px 14px}.toc ul{columns:1}.text-table{font-size:.85rem}.text-table td{padding:5px}}
+@media print{body{background:#fff;font-size:11pt}main{max-width:none;padding:0}.toc{break-after:page}.document-intro,.content-section{border:0;border-radius:0;padding:10mm 0;margin:0;break-inside:avoid}.content-section{break-before:page}.content-section h3{font-size:1.08rem;line-height:1.45;margin:22px 0 10px;padding-left:12px;border-left:3px solid var(--accent)}
+.content-section h2{color:#222}.text-table td{border-color:#aaa}a{color:inherit;text-decoration:none}}
+</style></head><body><main>
+<header>
+<h1>05_INV_UKPMS Manual_02_05v08</h1>
+<div class="meta">Converted from <a href="../05_INV_UKPMS%20Manual_02_05v08.pdf">05_INV_UKPMS Manual_02_05v08.pdf</a></div>
+</header>
+<nav class="toc" aria-label="Document headings"><h2>Contents</h2><ul>
+<li><a href="#section-1">Document Information</a></li>
+<li><a href="#section-2">Document History</a></li>
+<li><a href="#section-4">Introduction</a></li>
+<li><a href="#section-5">Overview of Inventory Survey</a></li>
+<li><a href="#section-6">Data collection considerations</a></li>
+<li><a href="#section-7">Is the network referencing up to date?</a></li>
+<li><a href="#section-8">Items/attributes to be collected</a></li>
+<li><a href="#section-9">Cross Sectional Position (XSP) Referencing</a></li>
+<li><a href="#section-10">Extent of Survey</a></li>
+<li><a href="#section-11">Inventory Item Parameters</a></li>
+<li><a href="#section-12">Changes to Inventory Attributes</a></li>
+<li><a href="#section-13">Inventory Survey Procedure</a></li>
+<li class="subheading-link"><a href="#section-14">Data collection considerations</a></li>
+<li class="subheading-link"><a href="#section-15">Start and end location of section</a></li>
+<li class="subheading-link"><a href="#section-16">Nominated Sections</a></li>
+<li class="subheading-link"><a href="#section-17">Width Measurements</a></li>
+<li class="subheading-link"><a href="#section-18">Feature Hierarchy</a></li>
+<li class="subheading-link"><a href="#section-19">Double Counting Errors</a></li>
+<li class="subheading-link"><a href="#section-20">Road junctions</a></li>
+<li class="subheading-link"><a href="#section-21">Junction bell-mouth areas</a></li>
+<li class="subheading-link"><a href="#section-22">Turning heads in cul-de-sac roads</a></li>
+<li class="subheading-link"><a href="#section-23">Roundabouts</a></li>
+<li class="subheading-link"><a href="#section-24">Lay-bys</a></li>
+<li class="subheading-link"><a href="#section-25">Remote Footways</a></li>
+<li class="subheading-link"><a href="#section-26">Cycle tracks</a></li>
+<li class="subheading-link"><a href="#section-27">Change of Cross Sectional Position</a></li>
+<li class="subheading-link"><a href="#section-28">Maintenance of Inventory data</a></li>
+<li><a href="#section-29">Typical Inventory Items</a></li>
+<li class="subheading-link"><a href="#section-30">Carriageway</a></li>
+<li class="subheading-link"><a href="#section-31">Central Island</a></li>
+<li class="subheading-link"><a href="#section-32">Cycle Track</a></li>
+<li class="subheading-link"><a href="#section-33">Footway</a></li>
+<li class="subheading-link"><a href="#section-34">Longitudinal Joint</a></li>
+<li class="subheading-link"><a href="#section-35">Transverse Joint</a></li>
+<li class="subheading-link"><a href="#section-36">Transverse Kerb</a></li>
+<li><a href="#section-37">Typical Inventory Rules</a></li>
+<li class="subheading-link"><a href="#section-38">Typical detail for collecting inventory widths</a></li>
+<li class="subheading-link"><a href="#section-39">Typical detail for surveying a roundabout</a></li>
+<li class="subheading-link"><a href="#section-40">Typical detail for junction</a></li>
+<li class="subheading-link"><a href="#section-41">Typical detail for starting a section</a></li>
+<li class="subheading-link"><a href="#section-42">Typical detail if footways extend beyond the carriageway</a></li>
+</ul></nav>
+<div class="document-intro">
+<p class="content-line">Volume 2 Visual Data Collection for UKPMS</p>
+<p class="content-line">Chapter 5: Inventory</p></div>
+<section class="content-section" id="section-1"><h2>Document Information</h2>
+<p class="content-line">Title (Sub Title) The UKPMS User Manual</p>
+<p class="content-line">Product Number UKPMS Manual July 2009</p><table class="text-table"><tbody>
+<tr><td>Author</td><td>James Wallis</td></tr>
+<tr><td>Description</td><td>This document describes the method of and provides guidelines</td></tr>
+</tbody></table>
+<p class="content-line">and recommendations for inventory data collection.</p></section>
+<section class="content-section" id="section-2"><h2>Document History</h2>
+<p class="content-line">Version Status Author Date Changes from Previous Version No</p>
+<p class="content-line">01 Draft JW 01/02/05 First draft for internal review based on the UKPMS Inventory Sub Group paper on data collection by M Thomas</p>
+<p class="content-line">02 Released JW 06/05/05 Incorporating comments from Visual Survey Sub Group and new document style</p><table class="text-table"><tbody>
+<tr><td>03</td><td>Revised</td><td>JW</td><td>30/06/05 Version for proof reading</td></tr>
+<tr><td>04</td><td>Final</td><td>JW</td><td>July 2005 Final for release</td></tr>
+<tr><td>05</td><td>Revised</td><td>JW</td><td>July 2009 Incorporating changes since 2007</td></tr>
+<tr><td>06</td><td>Review</td><td>JW</td><td>Sept 2009 Issued for external review</td></tr>
+<tr><td>07</td><td>Revised</td><td>KAG</td><td>Oct 2009 Revised following review</td></tr>
+<tr><td>08</td><td>Final</td><td>ME</td><td>30 Oct 2009 Final for release</td></tr>
+</tbody></table>
+<p class="content-line">PCIS Support Contractor TRL Crowthorne House Nine Mile Ride Wokingham Berkshire RG40 3GA www.pcis.org.uk</p>
+<p class="content-line">Email: support@ukpms.com</p>
+<p class="content-line">Phone: +44 (0)1344 770480</p>
+<p class="content-line">Fax: +44 (0)1344 770356</p></section>
+<section class="content-section" id="section-4"><h2>1 Introduction</h2>
+<p class="content-line">Table 1 shows the inventory items and respective attributes that may be collected, for use within a UKPMS system Item Item Code Attribute_1 Attribute_2</p><table class="text-table"><tbody>
+<tr><td>Carriageway</td><td>CW</td><td>Surface type</td><td>Width</td></tr>
+<tr><td>Cycle Track</td><td>CT</td><td>Surface type</td><td>Width</td></tr>
+<tr><td>Footway</td><td>FW</td><td>Surface type</td><td>Width</td></tr>
+<tr><td>Kerb</td><td>KB</td><td>Material</td><td>Length</td></tr>
+<tr><td>Lay By</td><td>LB</td><td>Surface type</td><td>Width</td></tr>
+<tr><td>Longitudinal Joint</td><td>LJ</td><td>Length</td><td>No</td></tr>
+<tr><td>Transverse Joint</td><td>TJ</td><td>Length</td><td>No</td></tr>
+<tr><td>Transverse Kerb</td><td>TK</td><td>Material</td><td>Length</td></tr>
+<tr><td>Verge</td><td>VG</td><td>Surface type</td><td>Width</td></tr>
+</tbody></table>
+<p class="content-line"><span class="caption-marker">Table 1</span> Inventory Items Inventory data are used by UKPMS during the processing of condition data. While not essential to the system, inventory data will affect the way condition data is processed by providing information on the area of the highway in which a defect has been recorded. This in turn can influence the selected treatments, ranking and estimated cost of repair. If no inventory data is available, default values for features are allocated. These values are applied to all road sections of the same type (i.e. all single 2-lane carriageways will be assumed to have the same width of carriageways, footways etc.) as defined in the system Rules and Parameters.</p>
+<p class="content-line">There are only two mandated inventory items which are required for UKPMS processing. These are transverse and longitudinal concrete joints. These are required to assist in the processing as it is not possible to estimate how many or where the joints are in a road section.</p>
+<p class="content-line">Inventory is also used within UKPMS for asset management purposes and will be used for determining the value of the asset and the Depreciated Replacement Cost (DRC) for Whole of Government Accounts (WGA).</p>
+<p class="content-line">It should be noted that the term Inventory in UKPMS currently refers to the length, width, surface and construction of highway features. As such it does not equate to the same term used in more comprehensive systems such as RMMS.</p>
+<p class="content-line">This document describes considerations and methodology of inventory data collection and while not exhaustive, provides guidelines and recommendations for data collection.</p></section>
+<section class="content-section" id="section-5"><h2>2 Overview of Inventory Survey</h2>
+<p class="content-line">The survey is normally conducted on foot, although alternatives such as collection by video survey are also available. The survey collects the location of highway features by start and end chainage, measured from the section’s start point. It is important that network characteristics, such as the zero chainage location of a section are clearly specified. Double counting of inventory assets must be avoided.</p>
+<p class="content-line">The method for data collection must ensure that inventory and defect data are collected consistently for all survey types.</p>
+<p class="content-line">The width of a feature is also measured at the start and end chainages, where appropriate, and lateral position is recorded using cross sectional position (XSP) codes. Details of the XSP codes can be found in Chapter 6 Cross Sectional Position (XSP) of Volume 2 of this UKPMS User Manual. The widths are used to calculate the area of the feature, but additional properties are also recorded as specified in the UKPMS Rules and Parameters.</p>
+<p class="content-line">A feature is regarded as continuous along a section until one of its parameters changes (such as the end of a footway or change in width, a difference in construction, change of cross sectional position etc.).</p>
+<p class="content-line">Inventory data can be collected electronically or on paper. Electronic data collection is recommended as this minimises duplication of work and reduces the need for data validation which may be carried out by the data collection software. If undertaken as a paper exercise, a method of validating and transferring the data into UKPMS will be required.</p>
+<p class="content-line">The UKPMS Rules and Parameters list the inventory items and associated attributes which can be loaded into accredited UKPMS systems.</p>
+<p class="content-line">It is useful if the information collected during an inventory survey is given to the surveyors who carry out assessment surveys to ensure they record the defects in the same cross-sectional position as the inventory.</p></section>
+<section class="content-section" id="section-6"><h2>3 Data collection considerations</h2>
+<p class="content-line">Inventory data are used in UKPMS in the following areas:</p>
+<p class="content-line">1 To refine pavement types using construction information</p>
+<p class="content-line">2 To calculate area of defects</p>
+<p class="content-line">3 In estimating costs of works</p>
+<p class="content-line">4 To map CVI defects collected at minimal XSP on sections using full XSP referencing.</p>
+<p class="content-line">5 To support DVI surveys <span class="caption-marker">Table 2</span> Uses of UKPMS pavement inventory items The Inventory data collected should support other survey data held in the system to improve the quality of the processed results. The most important questions to be answered before conducting a survey are:</p>
+<p class="content-line"> Is the Network referencing up to date?</p>
+<p class="content-line"> What items/attributes are to be collected?</p>
+<p class="content-line"> What level of cross sectional position is to be used? (must be the same as defined by the network)</p>
+<p class="content-line"> Extent of Survey?</p>
+<p class="content-line">To help decide on the type and extent of data collection, some further information on these points is given below.</p></section>
+<section class="content-section" id="section-7"><h2>4 Is the network referencing up to date?</h2>
+<p class="content-line">A model of the network to be surveyed should be in place in advance of the data collection exercise. This is necessary for a number of reasons including</p>
+<p class="content-line"> Providing the network section references and direction to record data against</p>
+<p class="content-line"> To locate the start and end locations of data collection for surveys (see below)</p>
+<p class="content-line"> To be able to scope and price the work</p>
+<p class="content-line"> To ensure required survey parameters are defined</p>
+<p class="content-line"> Section XSP Level</p>
+<p class="content-line"> Footway hierarchy values</p>
+<p class="content-line"> Nominated sections Inventory collection/loading problems can occur if section start and end points for data collection at road junctions are not clearly defined. The larger the junction and further from a 90&#186; turn the junction is, the more prominent this problem will become. Essentially two options of network modelling exist. Firstly data can be collected from the notional node point (i.e. 0 chainage runs from the centre of the adjoining road). Alternatively, data collection begins from the white lining of the junction, although a GIS model may indicate the section as ‘notionally’ starting from the centre of the adjoining road.</p>
+<p class="content-line">Although both methods are valid, it is imperative that a single interpretation is applied across the network for all data collection. It is recommended that the second approach is adopted as this will minimise the exposure to traffic during walked surveys, makes determination of the start point of a section easier for driven/machine surveys, and ensures that the recorded section length matches the carriageway length.</p>
+<p class="content-line">If instigating this recommendation, users should be aware that differences between section ‘digitised’ (i.e. GIS) and site ‘measured’ lengths can on occasion be significant and this can affect the quality of data location when displayed in GIS.</p>
+<p class="content-line">Users should also be aware that the default loading tolerance for inventory data is 5% (section length) or 20m, whichever is the greater. Because of this, care must be taken in setting up the network to avoid extensive time being spent sorting out postsurvey data fitting problems.</p></section>
+<section class="content-section" id="section-8"><h2>5 Items/attributes to be collected</h2>
+<p class="content-line">If only carriageway information is required within the database, the collection of other items may be redundant and so may not be collected. It is possible to collect additional inventory at a later date and append this to existing data (see Section 7 Extent of Survey below).</p></section>
+<section class="content-section" id="section-9"><h2>6 Cross Sectional Position (XSP) Referencing</h2>
+<p class="content-line">Inventory data can be collected using either Full or Minimum Cross section Position Referencing as described in Chapter 6 Cross Sectional Position (XSP) of</p>
+<p class="content-line">Volume 2 of this UKPMS User Manual. The level of referencing used is an attribute of network sections and cannot be defined by the data collection exercise.</p>
+<p class="content-line">Because of this, the level of XSP referencing must match that defined by the section or it will not load into UKPMS. This is important in relationship to carrying out machine surveys on your network. If you carry out machine surveys you MUST collect inventory to FULL cross-sectional positions. If you do not have this information within your system then you will not be able to process your data.</p></section>
+<section class="content-section" id="section-10"><h2>7 Extent of Survey</h2>
+<p class="content-line">Inventory data may be collected on one of more features on a section in any survey.</p>
+<p class="content-line">For example, users may decide to collect only carriageway inventory initially and collect footway inventory at the same time as undertaking a DVI survey. This has the advantage of ensuring that the two different data types are collected consistently, minimising the potential of data loss during loading and processing.</p>
+<p class="content-line">When inventory data is collected and loaded/committed into UKPMS, the user will typically have some control over how the data will replace the existing records in the database. Users should refer to their system documentation to determine the updating/overwriting options available.</p></section>
+<section class="content-section" id="section-11"><h2>8 Inventory Item Parameters</h2>
+<p class="content-line">All UKPMS Inventory items have the following attributes. Whether the information is collected will depend on the feature being collected. For example, Kerbs do not have a width measurement. The UKPMS Rules and Parameters give valid values for:</p>
+<p class="content-line"> Feature Hierarchy,</p>
+<p class="content-line"> Surface Types and</p>
+<p class="content-line"> Construction.</p>
+<p class="content-line">They are:</p>
+<p class="content-line"> Start Chainage</p>
+<p class="content-line"> End Chainage</p><table class="text-table"><tbody>
+<tr><td> Start Width</td><td>– Not for Kerbs</td></tr>
+<tr><td> End Width</td><td>– Not for Kerbs</td></tr>
+</tbody></table>
+<p class="content-line"> Feature Hierarchy – To be defined by the user</p>
+<p class="content-line"> Surface Type – Defined as ‘Material Type’ for Kerbs</p>
+<p class="content-line"> Construction – Not for Kerbs All chainage measurements are to the nearest metre.</p>
+<p class="content-line">It is not possible to know from observation what the construction of a feature is.</p>
+<p class="content-line">For example a road may appear to be bituminous, but is actually concrete overlaid with bituminous. Attribute must be collected using what is known rather than what could be assumed and as such should not be made the responsibility of the Surveyor.</p></section>
+<section class="content-section" id="section-12"><h2>9 Changes to Inventory Attributes</h2>
+<p class="content-line">Whenever the surface, construction or feature hierarchy changes (material type for kerbs), the creation of a new inventory item is the only way to record the change.</p>
+<p class="content-line">Alternatively, if all inventory data is collected as having an unknown surface type and construction, then only any changes to the hierarchy need to be recorded; this alternative results in fewer records within the database, and reduces potential data conflicts.</p></section>
+<section class="content-section" id="section-13"><h2>10 Inventory Survey Procedure</h2>
+</section>
+<section class="content-section" id="section-14"><h2>10.1 Data collection considerations</h3>
+<p class="content-line">Significant variations in road and feature layout can occur when recording inventory. The selected method must ensure the collection of data is consistent for all survey types. It is important that inventory and other survey data are collected to complement rather than conflict with each other. Alignment of inventory and condition data can have implications for data processing, especially in connection with DVI data so the sections below explain steps which can be taken to minimise data conflicts.</p></section>
+<section class="content-section" id="section-15"><h2>10.2 Start and end location of section</h3>
+<p class="content-line">Inventory data can be collected in either the forward or reverse direction of the section, further information on survey direction is given in Section 7.3 Survey Direction of Chapter 1 Overview of Visual Data Collection of Volume 2 of this UKPMS User Guide. When collecting data in the reverse direction, cross sectional positions should be recorded as they are observed, recording the direction of the survey as reversed means that UKPMS will reverse the data and XSP codes automatically.</p>
+<p class="content-line">Definition of the start and end point of sections needs to be defined by the network model, (Section 7.3 Survey Direction of Chapter 1). All data collection must be undertaken consistently to the network model or data conflicts between different surveys will be likely, leading to survey data either not being accepted into the database, or being lost during UKPMS processing.</p></section>
+<section class="content-section" id="section-16"><h2>10.3 Nominated Sections</h3>
+<p class="content-line">Two different network sections may both contain the same feature, such as the central reservation of a dual carriageway. To avoid data being either collected twice or not at all on these features, one of the two adjoining network sections can be assigned as the nominated section. This is a network attribute that indicates which section will have the shared features data assigned to it.</p></section>
+<section class="content-section" id="section-17"><h2>10.4 Width Measurements</h3>
+<p class="content-line">The recorded width at the start and end of all inventory items must be exactly as measured on site. UKPMS calculates all areas as trapezoids, so there is not a limitation requiring start and end widths to be the same. By making measures of the start and end width of each feature as individual areas, it will also produce the best measure of the area as it exists on the ground. See also Section 10.10 below for specific requirements for roundabouts.</p></section>
+<section class="content-section" id="section-18"><h2>10.5 Feature Hierarchy</h3>
+<p class="content-line">The associated hierarchy for Carriageway, Footway and Cycletrack features is defined in the Code of Practice for Maintenance Management. The carriageway hierarchy is defined for all carriageways as a network section attribute which must be defined. Footways can also have a default Hierarchy assigned as an attribute of section, but footways and cycle tracks can have their own Hierarchy defined during Inventory data collection.</p>
+<p class="content-line">This ability is useful where the hierarchy of a non-carriageway item changes within the limit of a single network section. However, hierarchy attributes must be defined by the User in advance of any survey work. The surveyor will not be able to make an informed assessment of a site, as there will not be enough time available during the survey.</p></section>
+<section class="content-section" id="section-19"><h2>10.6 Double Counting Errors</h3>
+<p class="content-line">Data collection needs to be consistent and represent features as they appear on the ground. It is important that where areas of two road sections overlap, the features common to both are recorded against a single section for inventory and all other survey types. Most examples of this occur at junctions where the off carriageway features are common to two (or more) network sections.</p>
+<p class="content-line">All UKPMS surveys must apply the same method to ensure that recorded defects correspond to each other and also to record inventory consistently. The methods described below are not definitive. They are suggestions for a simple and consistent model to minimise confusion of the location of items collected.</p>
+<p class="content-line">Data collection must always follow the locally defined method to ensure consistency with any previously and subsequently collected UKPMS data.</p></section>
+<section class="content-section" id="section-20"><h2>10.7 Road junctions</h3>
+<p class="content-line">When crossing a junction with another road which is a separate section, all offcarriageway items must be collected to the end-chainage and then picked up again on the other side of the junction. The off carriageway items on the main section should be recorded as if they continue in a straight line to the kerb edge on both sides of the junction, as shown in <span class="caption-marker">Figure 1</span>; this avoids double counting areas.</p>
+<p class="content-line">Similarly, when measuring items on the side road (Section B), the carriageway item will start at the white lines of the junction, but the off carriageway items must not be recorded until the start of the area which has not been recorded against the adjacent road section (Section A).</p>
+<p class="content-line">B N O I T C E Area to be collected with Section A S Note kerb collection stops at the tangent point SECTION A</p><p class="content-line caption"><span class="caption-marker">Figure 1</span> Inventory Area to be collected</p></section>
+<section class="content-section" id="section-21"><h2>10.8 Junction bell-mouth areas</h3>
+<p class="content-line">Only a few items need to be collected to measure a bell mouth area with reasonable accuracy when using a trapezoidal method. If many items are collected on short measurements, data could be lost during data fitting. Typically, measuring an entire bell-mouth as one item will overestimate the areas by about 25%, but taking two measures reduces this error to about 5%. Figure 2 shows the trapezoidal method.</p>
+<p class="content-line">FW VG VG FW C/W Measure as single Trapezoid ~ +25% Measure as two Trapezoids ~ +5% VG FW</p><p class="content-line caption"><span class="caption-marker">Figure 2</span> Junction bell-mouth areas</p></section>
+<section class="content-section" id="section-22"><h2>10.9 Turning heads in cul-de-sac roads</h3>
+<p class="content-line">Users need to establish their own convention to define when turning head areas should be measured as a change in carriageway width, or when these should be considered as separate sections. Small areas of less than 10 sq m – 20 sq m can be easily recorded as a wider area of carriageway and this will simplify future data collection.</p>
+<p class="content-line">Where a footway runs at the back of the carriageway at the top of a turning head, the recorded Inventory cannot exceed the section length as defined by the carriageway limit. To compensate for this, Transverse XSP codes can be used to record the item, using a dummy start chainage based on measuring the length of the feature back from the end chainage of the section. As the item is recorded against a Transverse XSP code, there will not be a system conflict due to overlapping chainage of features. As with other data collection rules, local decisions need to be made to ensure data consistency, but one method is illustrated in <span class="caption-marker">Figure 3</span>.</p>
+<p class="content-line">LT RT LT RT LT RT Max.</p>
+<p class="content-line">Chainage LT LT LT L RT RT C/W L2 L1 R1 R2 FW VG VG FW FW VG VG FW <span class="caption-marker">Figure 3</span> Turning Heads The off carriageway features need to be measured backwards from the end carriageway chainage to the tangent point at the start of the turning head feature.</p>
+<p class="content-line">Using the appropriate Transverse XSP code, the detail will be consistently picked up and the area of the feature accurately recorded.</p>
+<p class="content-line">If Transverse XSP codes are used, users must beware that the forward survey direction must apply to all surveys for that section. If these are surveyed in the reverse direction the chainages of items will not match the inventory and data may be lost.</p></section>
+<section class="content-section" id="section-23"><h2>10.10 Roundabouts</h3>
+<p class="content-line">Only larger roundabouts (i.e. with a kerbed central island) should be defined as a separate network section as it would be dangerous, and for machine surveys impossible, to undertake data collection.</p>
+<p class="content-line">It is recommended that roundabouts be measured around the outside circumference of the central island, in the direction of traffic flow. Where features exist on the central island, these should be recorded in XSP position R (minimum XSPs) or R1, R2 etc. (full XSPs). To ensure that the recorded area of a central island feature is consistent with the actual area, the measurement recorded as the width to the centre of the island must be half of the actual radius.</p>
+<p class="content-line">The consistent recording of features on the outside of the carriageway around roundabouts is difficult to define to ensure consistency. Essentially there are two choices:</p>
+<p class="content-line">1. Record all outside off carriageway items against the approaching sections so no (left, off –carriageway) data is held against the roundabout section.</p>
+<p class="content-line">2. Record all details within a boundary traced around the roundabouts outer boundary.</p>
+<p class="content-line">It is recommended that the second option be used as this will make data easier to record, retrieve, interrogate and display graphically.</p>
+<p class="content-line">An approximation of the sort of boundary conditions is shown in <span class="caption-marker">Figure 4</span>. Note that central island features on approaching carriageways are recorded on the (nominated) approach sections, not the roundabout section.</p>
+<p class="content-line"><span class="caption-marker">Figure 4</span> Roundabout Figure 4 is an example of measuring features within the boundary of a roundabout.</p>
+<p class="content-line">The central island is measured as a verge in R1. To measure the area of the island accurately, the verge width should be half the radius of the island (R1 x 0.5), and the length the outer circumference of the central island.</p></section>
+<section class="content-section" id="section-24"><h2>10.11 Lay-bys</h3>
+<p class="content-line">Where the lay-by is not separated from the road as shown in <span class="caption-marker">Figure 5</span>(a), it should be recorded as CW items in XSP – L1 if using full XSP codes, or as a wider CW item recorded in C if using minimal XSP codes. Where the lay-by is separated from the main carriageway (Ox-Bow), shown in <span class="caption-marker">Figure 5</span>(b), this can be recorded as a separate section which will ensure that a paved verge between the lay-by and the main carriageway can also be recorded (in the nominated section) and that the distinction between the paved areas can be made using both full and minimal XSP codes.</p>
+<p class="content-line">Lay-by is left of main running lane Lay-by is left of main running lane but grass -L1 CL1 CL2 R1 CL1 L1 CL1 verge is present, Section Section therefore new section All in one Section A B is required <span class="caption-marker">Figure 5</span>(a) Lay-by (b) Ox bow Lay-by</p></section>
+<section class="content-section" id="section-25"><h2>10.12 Remote Footways</h3>
+<p class="content-line">A remote footway, or those which do not run parallel to the carriageway, may be recorded as separate sections. Alternatively they may be recorded as having the same length as the section, but having a greater width, to account for the difference in area if this is significant, or through the use of transverse XSP codes.</p></section>
+<section class="content-section" id="section-26"><h2>10.13 Cycle tracks</h3>
+<p class="content-line">Cycle tracks are an ‘off carriageway’ item within UKPMS, so only off carriageway cross sectional positions can be used to record their location. As more than one item can exist in a Cross Sectional position, on carriageway cycle tracks can be recorded in L1 in addition to footway items.</p></section>
+<section class="content-section" id="section-27"><h2>10.14 Change of Cross Sectional Position</h3>
+<p class="content-line">Where a new feature starts the cross sectional position of the item must change at the earliest point. For example where a footway is moving away from the kerb line at the point where the verge starts.</p></section>
+<section class="content-section" id="section-28"><h2>10.15 Maintenance of Inventory data</h3>
+<p class="content-line">It is essential that following collection the inventory data is kept current to ensure that other collected defect data will match the inventory features in the system. If defect data does not correspond to inventory data, during automatic pass processing, the condition data is dropped from the processing.</p>
+<p class="content-line">New inventory data will need to be collected if the physical layout of the road changes as this will have an effect on previously recorded features and could change the overall section length. Similarly if any feature is reconstructed with new material then the associated inventory data must be updated. Maintenance of the inventory data will ensure that data conflicts are minimised and maximum use is gained from other collected data.</p>
+<p class="content-line">If inventory data is not collected, any changes in section length will still need to be recorded in your UKPMS database to prevent data loading problems caused by changes on the ground.</p></section>
+<section class="content-section" id="section-29"><h2>11 Typical Inventory Items</h2>
+<p class="content-line">The following section shows the inventory items and respective attributes that may be collected.</p><table class="text-table"><tbody>
+<tr><td>ITEM</td><td>ITEM CODE</td></tr>
+<tr><td>Carriageway</td><td>CW</td></tr>
+<tr><td>Central Island</td><td>CI</td></tr>
+<tr><td>Cycle Track</td><td>CT</td></tr>
+<tr><td>Footway</td><td>FW</td></tr>
+<tr><td>Kerb</td><td>KB</td></tr>
+<tr><td>Lay By</td><td>LB</td></tr>
+<tr><td>Longitudinal Joint</td><td>LJ</td></tr>
+<tr><td>Transverse Joint</td><td>TJ</td></tr>
+<tr><td>Transverse Kerb</td><td>TK</td></tr>
+<tr><td>Verge</td><td>VG</td></tr>
+</tbody></table>
+<p class="content-line"><span class="caption-marker">Table 3</span> Typical UKPMS Inventory items and attributes The above 10 items are not exhaustive and further items of inventory may be collected in the future, for asset management and asset valuation.</p></section>
+<section class="content-section" id="section-30"><h2>11.1 Carriageway</h3>
+<p class="content-line">ITEM: Carriageway ITEM CODE: CW VALID XSP: -L1,-L2,-L3,CL1,CL2,CL3,CL4,CL5,CL6,+L1,+L2,+L3 -R1,-R2,-R3,CR1,CR2,CR3,CR4,CR5,CR6 ,+R1,+R2,+R3 ITEM That part of the highway designed for use by vehicular traffic.</p>
+<p class="content-line">DESCRIPTION: Excludes Hard Shoulders, Lay-bys and crossovers RULES: The carriageway width shall be recorded every 100m in a rural environment and every 50m in an urban environment. (This should be recorded even if the carriageway width does not alter).</p>
+<p class="content-line">A new width shall be recorded where the carriageway width alters by more than 0.5m from the previous recorded width.</p>
+<p class="content-line">You cannot record part width of carriageway, therefore if part of the carriageway is antiskid then record carriageway as anti skid and use the notebook facility to record the ACTUAL width and comment on which UKPMS XSP the anti skid is present.</p>
+<p class="content-line">A bus Lane is given the appropriate running lane XSP, i.e. CL1 ITEM XSP As above ATTRIBUTES:</p>
+<p class="content-line">Current chainage To nearest metre Surface type: Bituminous, Surface Dress, Setts, High Friction surfacing, Concrete, Blocks &amp; Other Width To nearest 0.1m This is a running item.</p>
+<p class="content-line caption"><span class="caption-marker">Table 4</span> Carriageway inventory items</p></section>
+<section class="content-section" id="section-31"><h2>11.2 Central Island</h3>
+<p class="content-line">ITEM: Central Island ITEM CODE: CI VALID XSP: -L1,-L2,-L3,CL1,CL2,CL3,CL4,CL5,CL6,+L1,+L2,+L3 -R1,-R2,-R3,CR1,CR2,CR3,CR4,CR5,CR6,+R1,+R2,+R3 CC ITEM An obstruction in the carriageway to split traffic into lanes and/or to</p>
+<p class="content-line">DESCRIPTION: provide a pedestrian refuge RULES: A Central Island shall be recorded in XSP CC unless it is not in the centre of the carriageway, in which case it shall be recorded with the same XSP as the lane immediately adjacent to it on the left hand side Inventory items situated in the central island shall be recorded in the same XSP as the Central island.</p>
+<p class="content-line">Central island recorded in two parts with a pedestrian refuge shall be treated as a single item and a XO recorded if there is a change in the surface type ITEM XSP As Above ATTRIBUTES:</p>
+<p class="content-line">Current chainage To nearest metre Surface Grass, Bituminous, Concrete, Surface Dress, Flags, Blocks, Setts &amp; Other Width To nearest 0.1m This is a Running item</p><p class="content-line caption"><span class="caption-marker">Table 5</span> Central island inventory items</p></section>
+<section class="content-section" id="section-32"><h2>11.3 Cycle Track</h3>
+<p class="content-line">ITEM: Cycle Track ITEM CODE: CT VALID XSP: L1,L2,L3,L4,L5,L6,L7,L8,L9 R1,R2,R3,R4,R5,R6,R7,R8,R9 ITEM An area of the highway, off carriageway, which is exclusively</p>
+<p class="content-line">DESCRIPTION: reserved for the use of pedal cycles.</p>
+<p class="content-line">RULES: The Cycle track shall be recorded every 100m in a rural environment and every 50m in an urban environment. (This should be recorded even if the Cycle track width does not alter).</p>
+<p class="content-line">A new width shall be recorded where the width alters by more than 0.5m from the previous recorded width.</p>
+<p class="content-line">When a cycle track and footway occur together a footway shall be recorded Road marking associated with a cycle track shall NOT be recorded separately.</p>
+<p class="content-line">ITEM XSP ATTRIBUTES Current chainage To nearest metre Surface type Bituminous, Surface Dress, Setts, High Friction surfacing, Concrete, Blocks &amp; Other Width To nearest 0.1m This is a running item</p><p class="content-line caption"><span class="caption-marker">Table 6</span> Cycle track inventory items</p></section>
+<section class="content-section" id="section-33"><h2>11.4 Footway</h3>
+<p class="content-line">ITEM: Footway ITEM CODE: FW VALID XSP: L1,L2,L3,L4,L5,L6,L7,L8,L9 R1,R2,R3,R4,R5,R6,R7,R8,R9 ITEM An area of the highway, off carriageway, which is exclusively reserved</p>
+<p class="content-line">DESCRIPTION: for the use of pedestrians.</p>
+<p class="content-line">RULES: The Footway shall be recorded every 100m in a rural environment and every 50m in an urban environment. (This should be recorded even if the footway width does not alter).</p>
+<p class="content-line">A new width shall be recorded where the width alters by more than 0.5m from the previous recorded width.</p>
+<p class="content-line">ITEM XSP ATTRIBUTES:</p>
+<p class="content-line">Current chainage To nearest metre Surface Type Bituminous, Concrete, Surface Dress, Setts, Concrete Flags, Natural Stone Flags, Blocks, Tactile Surfacing, Other Width To nearest 0.1m Hierarchy/Usage</p><table class="text-table"><tbody>
+<tr><td>1a</td><td>Prestigious walking zone</td></tr>
+<tr><td>1</td><td>Primary Walking route</td></tr>
+<tr><td>2</td><td>Secondary Walking Route</td></tr>
+<tr><td>3</td><td>Link Footway</td></tr>
+<tr><td>4</td><td>Local access footway</td></tr>
+</tbody></table>
+<p class="content-line">This is a running item <span class="caption-marker">Table 7</span> Footway inventory items 11.5 Kerb ITEM: Kerb ITEM CODE: KB VALID XSP: LE,L1,L2,L3,L4,L5,L6,L7,L8,L9 RE,R1,R2,R3,R4,R5,R6,R7,R8,R9 -L1,-L2,-L3,CL1,CL2,CL3,CL4,CL5,CL6,+L1,+L2,+L3 -R1,-R2,-R3,CR1,CR2,CR3,CR4,CR5,CR6 +R1,+R2,+R3 ITEM A natural or man-made block for bordering a carriageway / hard</p>
+<p class="content-line">DESCRIPTION: shoulder and limiting the footway or verge RULES: A combined kerb and drainage unit such as Beaney Blocks or Kerb &amp; Channel shall NOT be recorded under this item, it should be recorded under the channel item.</p>
+<p class="content-line">ITEM XSP ATTRIBUTES:</p>
+<p class="content-line">Current chainage To nearest metre Material Concrete, Stone, Asphalt, Setts &amp; Other Type Normal, Safety &amp; Other This is a running item <span class="caption-marker">Table 8</span> Kerb inventory items 11.5.1 Lay-By ITEM: Lay-By ITEM CODE: LB VALID XSP: -L1, -L2, -L3, -L4, -L5, -L6 &amp; -R1, -R2, -R3, -R4, -R5, -R6 Or CL1, CL2 if an “Ox Bow” Lay-by ITEM A part of the highway set aside for vehicles to withdraw from the</p>
+<p class="content-line">DESCRIPTION: general flow of traffic and wait for short periods.</p>
+<p class="content-line">RULES: Normal measurements shall be taken.</p>
+<p class="content-line">If the lay-by forms part of an oxbow lay-by than it shall be surveyed as a different section ITEM XSP ATTRIBUTES:</p>
+<p class="content-line">Current chainage To nearest metre Type Lay-By, Bus bay, Other Surface Type Bituminous, Surface Dress, Setts, High Friction surfacing, Concrete, Blocks &amp; Other Width To nearest 0.1m This is a running item</p><p class="content-line caption"><span class="caption-marker">Table 9</span> Lay-by inventory items</p></section>
+<section class="content-section" id="section-34"><h2>11.6 Longitudinal Joint</h3>
+<p class="content-line">ITEM: Longitudinal ITEM CODE: LJ Joint VALID XSP: -L1,-L2,-L3,LE,CL1,CL2,CL3,CL4,CL5,CL6,CC +L1,+L2,+L3 -R1,-R2,-R3,RE,CR1,CR2,CR3,CR4,CR5,CR6, +R1,+R2,+R3 ITEM CONCRETE ROADS ONLY</p>
+<p class="content-line">DESCRIPTION: This is an expansion joint which runs longitudinally along the carriageway. This allows the concrete bays to expand and contract in summer and winter and usually has a black sealant within the gaps.</p>
+<p class="content-line">This item is mandatory for UKPMS DVI Concrete surveys, to enable correct processing within UKPMS.</p>
+<p class="content-line">RULES: The start and end location shall be recorded.</p>
+<p class="content-line">ITEM ATTRIBUTES: XSP Current chainage To nearest metre This is a running item</p><p class="content-line caption"><span class="caption-marker">Table 10</span> Longitudinal joint inventory items</p></section>
+<section class="content-section" id="section-35"><h2>11.7 Transverse Joint</h3>
+<p class="content-line">ITEM: Transverse Joint ITEM CODE: TJ VALID XSP: -L1,-L2,-L3,CL1,CL2,CL3,CL4,CL5,CL6,+L1,+L2,+L3 -R1,-R2,-R3,CR1,CR2,CR3,CR4,CR5,CR6,+R1,+R2,+R3 ITEM CONCRETE ROADS ONLY</p>
+<p class="content-line">DESCRIPTION: This is an expansion joint which runs transversely across the carriageway. This allows the concrete bays to expand and contract in summer and winter and usually has a sealant within the gaps.</p>
+<p class="content-line">This item is mandatory for UKPMS DVI Concrete surveys, to enable correct processing within UKPMS.</p>
+<p class="content-line">RULES: Recorded in all XSP’s the joint crosses ITEM XSP As Above ATTRIBUTES:</p>
+<p class="content-line">Chainage To nearest metre This is a point item</p><p class="content-line caption"><span class="caption-marker">Table 11</span> Transverse joint inventory items</p></section>
+<section class="content-section" id="section-36"><h2>11.8 Transverse Kerb</h3>
+<p class="content-line">ITEM: Transverse Kerb ITEM CODE: TK VALID XSP: LE RE -L1,-L2,-L3,CL1,CL2,CL3,CL4,CL5,CL6,+L1,+L2,+L3 -R1,-R2,-R3,CR1,CR2,CR3,CR4,CR5,CR6,+R1,+R2,+R3 CC ITEM A natural or man-made block for bordering a carriageway / hard</p>
+<p class="content-line">DESCRIPTION: shoulder and limiting the footway or verge RULES: Record transverse kerb where any kerb runs away from the carriageway generally at hammer heads. These are to be recorded in XSP LE or RE All transverse kerbs associated with central islands are to be recorded with the central island XSP.</p>
+<p class="content-line">ITEM XSP ATTRIBUTES:</p>
+<p class="content-line">Current chainage To nearest metre Material Concrete, Stone, Asphalt, Setts &amp; Other Type Normal, Safety &amp; Other Length To nearest 0.1m This is a Point item <span class="caption-marker">Table 12</span> Transverse kerb inventory items 11.9 Verge ITEM: Verge ITEM CODE: VG VALID XSP: L1,L2,L3,L4,L5,L6,L7,L8,L9 R1,R2,R3,R4,R5,R6,R7,R8,R9 ITEM The part of the highway outside of the carriageway, but is not part of</p>
+<p class="content-line">DESCRIPTION: the footway. It can be found separating the footway from the carriageway.</p>
+<p class="content-line">RULES: This item shall be recorded every 100m in a rural environment and every 50m in an urban environment. (This should be recorded even if the width does not alter).</p>
+<p class="content-line">A new entry shall be recorded where the width alters by more than 0.5m from the previous recorded width and / or the angle changes.</p>
+<p class="content-line">Verge width extends to highway boundary, unless no boundary is visible, in which case a width of 3m shall be entered.</p>
+<p class="content-line">ITEM XSP As Above ATTRIBUTES:</p>
+<p class="content-line">Current chainage To nearest metre Surface Grass, Bituminous, Concrete, Surface Dress, Flags, Blocks, Setts &amp; Other Actual Width To nearest 0.1m Maintained Width To nearest 0.1m This is a Running item</p><p class="content-line caption"><span class="caption-marker">Table 13</span> Verge inventory items</p></section>
+<section class="content-section" id="section-37"><h2>12 Typical Inventory Rules</h2>
+<p class="content-line">The following are typical requirements for inventory collection:</p><table class="text-table"><tbody>
+<tr><td>1</td><td>All width measurements to be to nearest 0.1m.</td></tr>
+<tr><td>2</td><td>All widths should be checked, as a minimum, every 50m in an urban</td></tr>
+</tbody></table>
+<p class="content-line">environment and 100m in a rural environment.</p>
+<p class="content-line">3 All measurements assume widths change gradually. Refer to section 12.1 Typical details for collecting inventory widths for further guidance.</p>
+<p class="content-line">4 When making a measurement with a standard “Trumeter” (or similar) measuring wheel ensure 0.15m is added to the width measured if the centre line of the wheel does not meet the edge of the item being measured i.e. measuring a footpath against a wall.</p>
+<p class="content-line">5 Ensure that QA procedures include the calibration of measuring wheels.</p>
+<p class="content-line">The calibration factor for the wheels is to be entered into the DCD for ensuring sections lengths are true.</p>
+<p class="content-line">6 Ensure that all Health and Safety procedures are followed, including the display and placement of “Surveying” signs.</p>
+<p class="content-line">7 Footway hierarchy shall be changed to “Primary walking route” when it passes any public building i.e. School, Shops, Doctors surgery etc.</p>
+<p class="content-line">8 Roundabouts shall be inspected with two passes to ascertain the correct length of each item. The first pass shall go around the outside of the roundabout picking up the carriageway and any items to the left of the outside kerb. The second pass shall run around the inside kerb line picking up the island. The width to be recorded for the inside verge will be the diameter divided by 4. Refer to section 12.2 Typical detail for surveying a roundabout.</p>
+<p class="content-line">9 If a boundary is not visible then the verge width is to be recorded as 3 metres.</p>
+<p class="content-line">10 Section 12.3 Typical detail for junction describes how areas should be allocated to adjoining sections at junctions.</p>
+<p class="content-line">11 All sections start from the node locations which may be in the centre of another road. If this is the case then the road width may not start until chainage 3 etc. See Section 12.4 Typical detail for starting a section.</p>
+<p class="content-line">12 All network queries should be reported to a member of the network referencing team.</p>
+<p class="content-line">13 The Note item (NT) is to help with notes and to report any safety related defects.</p>
+<p class="content-line">14 When a spur or hammerhead extends beyond 10m then a new section should be added.</p>
+<p class="content-line">15 Where the carriageway finishes at a transverse kerb and the footway extends beyond the kerb then the footway width is to be increased appropriately. If the footway extends 5m beyond the end of the carriageway then a new footway section may be added. See a member of the network referencing team for specific queries regarding this matter.</p>
+<p class="content-line">Where this occurs the footway length may be greater than the carriageway length. Section 12.4 Typical detail for starting a section describes this.</p>
+<p class="content-line">16 Linear Items (such as Longitudinal Joints) running on the boundary of two XSPs should be recorded “to the left”, except in the case of items that can be allocated to one of the linear XSPs, such as Left or Right Carriageway edge (LE or RE), or Left or Right Highway Boundaries (RB or LB) or in the Centre of the Carriageway (CC).</p>
+<p class="content-line caption"><span class="caption-marker">Table 14</span> Typical requirements for inventory collection</p></section>
+<section class="content-section" id="section-38"><h2>12.1 Typical detail for collecting inventory widths</h3>
+<p class="content-line">How computer interprets the data 1.8m 1.8m 3.6m 3.6m</p>
+<p class="content-line">0 67 68 123 The above example shows how to collect the widths of a footway if the width of the footway changes abruptly. All other areas are collected as shown in the diagram below.</p><table class="text-table"><tbody>
+<tr><td>1 .8m</td><td>1.8 m</td><td>3 .6 m</td></tr>
+<tr><td>0</td><td>67</td><td>1 23</td></tr>
+</tbody></table>
+<p class="content-line">As you can see in the second example there is no need for the measurement at chainage 68.</p></section>
+<section class="content-section" id="section-39"><h2>12.2 Typical detail for surveying a roundabout</h3>
+<p class="content-line">Perimeter and area to be collected on 1st pass Perimeter and area to be collected on 2nd pass D</p></section>
+<section class="content-section" id="section-40"><h2>12.3 Typical detail for junction</h3>
+<p class="content-line">B N O I T C E Area to be collected with Section A S Note kerb collection stops at the tangent point SECTION A The area not shaded is to be collected as part of section B</p></section>
+<section class="content-section" id="section-41"><h2>12.4 Typical detail for starting a section</h3>
+<p class="content-line">Area collected with Section B SECTION B Area collected with Section A Ch. 12 Node location Ch. 8 Ch. 5 Ch. 4 Ch. 3 Ch. 0 SECTION A As you can see from the diagram above the area to be collected with Section B does not start until chainage 3 as chainage 0 is at the node location</p></section>
+<section class="content-section" id="section-42"><h2>12.5 Typical detail if footways extend beyond the carriageway</h3>
+<p class="content-line">Area to be collected beyond the length of the carriageway Cway finished at this point This length from end of cway to end of footway &lt;5m otherwise see NYCC Transverse Kerbs entered The area shaded in blue is to be collected with the road section if the length from end of carriageway to end of footway if less than 5m. If this is not the case then the footway may be allocated its own section. For further information see a member of the network referencing team.</p></section>
+<p class="original">Source: <a href="../05_INV_UKPMS%20Manual_02_05v08.pdf">05_INV_UKPMS Manual_02_05v08.pdf</a></p>
+</main></body></html>

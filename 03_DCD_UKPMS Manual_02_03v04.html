@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>03_DCD_UKPMS Manual_02_03v04</title>
+<style>
+:root{color-scheme:light;--ink:#17212b;--muted:#586777;--line:#d5dde5;--paper:#fff;--wash:#f3f6f9;--accent:#155b82}
+*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1060px;margin:0 auto;padding:32px 24px 64px}header{padding:24px 0;border-bottom:1px solid var(--line);margin-bottom:28px}
+h1{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.25;margin:0 0 8px;overflow-wrap:anywhere}
+.meta{color:var(--muted);font-size:.9rem}.toc{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:18px 22px;margin:24px 0}
+.toc h2{font-size:1.05rem;margin:0 0 8px}.toc ul{margin:0;padding-left:22px;columns:2;column-gap:32px}.toc li{break-inside:avoid}
+a{color:var(--accent);text-underline-offset:2px}.document-intro,.content-section{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:26px 30px;margin:20px 0;scroll-margin-top:16px}
+.content-section h3{font-size:1.08rem;line-height:1.45;margin:22px 0 10px;padding-left:12px;border-left:3px solid var(--accent)}
+.content-section h2{font-size:1.3rem;line-height:1.4;margin:0 0 18px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.secondary-heading{font-size:1.12rem;line-height:1.45;margin:24px 0 8px;padding-left:12px;border-left:3px solid var(--accent)}
+.caption{margin:8px 0 16px;text-align:center;color:var(--muted);font-size:.92rem;font-weight:600;line-height:1.45}
+.caption-marker{color:var(--accent);font-weight:700}
+.toc li.subheading-link{margin-left:1rem;font-size:.95em}
+.text-table tr:first-child td{background:#e8eef3;font-weight:650}
+.content-line{margin:0 0 .55rem;white-space:pre-wrap;overflow-wrap:anywhere}.text-table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:.95rem}
+.text-table td{border:1px solid var(--line);padding:7px 10px;vertical-align:top;white-space:pre-wrap;overflow-wrap:anywhere}
+.original{margin-top:24px;font-size:.9rem;color:var(--muted)}
+@media(max-width:650px){.content-section h3,.secondary-heading{font-size:1rem;margin-top:18px}.caption{font-size:.88rem}main{padding:18px 12px 40px}.document-intro,.content-section{padding:18px 14px}.toc ul{columns:1}.text-table{font-size:.85rem}.text-table td{padding:5px}}
+@media print{body{background:#fff;font-size:11pt}main{max-width:none;padding:0}.toc{break-after:page}.document-intro,.content-section{border:0;border-radius:0;padding:10mm 0;margin:0;break-inside:avoid}.content-section{break-before:page}.content-section h3{font-size:1.08rem;line-height:1.45;margin:22px 0 10px;padding-left:12px;border-left:3px solid var(--accent)}
+.content-section h2{color:#222}.text-table td{border-color:#aaa}a{color:inherit;text-decoration:none}}
+</style></head><body><main>
+<header>
+<h1>03_DCD_UKPMS Manual_02_03v04</h1>
+<div class="meta">Converted from <a href="../03_DCD_UKPMS%20Manual_02_03v04.pdf">03_DCD_UKPMS Manual_02_03v04.pdf</a></div>
+</header>
+<nav class="toc" aria-label="Document headings"><h2>Contents</h2><ul>
+<li><a href="#section-1">Document Information</a></li>
+<li><a href="#section-2">Document History</a></li>
+<li><a href="#section-4">Data Capture Devices</a></li>
+<li><a href="#section-5">DCD Accreditation</a></li>
+<li><a href="#section-6">The Accreditation Procedure</a></li>
+<li><a href="#section-7">Certification</a></li>
+<li><a href="#section-8">DCD Accreditation Objectives – CVI Data Collection</a></li>
+<li><a href="#section-9">DCD Accreditation Objectives - DVI data collection</a></li>
+<li><a href="#section-10">DCD Accreditation Objectives - HMDIF format and file contents</a></li>
+<li><a href="#section-11">Issues not included in the current DCD Accreditation</a></li>
+</ul></nav>
+<div class="document-intro">
+<p class="content-line">Volume 2 Visual Data Collection for UKPMS</p>
+<p class="content-line">Chapter 3: DCD Software &amp; Accreditation</p></div>
+<section class="content-section" id="section-1"><h2>Document Information</h2>
+<p class="content-line">Title (Sub Title) The UKPMS User Manual</p>
+<p class="content-line">Chapter 3. DCD Software &amp; Accreditation</p>
+<p class="content-line">Product Number UKPMS Manual July 2009</p><table class="text-table"><tbody>
+<tr><td>Author</td><td>James Wallis</td></tr>
+<tr><td>Description</td><td>This chapter describes the principles and objectives of DCD</td></tr>
+</tbody></table>
+<p class="content-line">accreditation.</p></section>
+<section class="content-section" id="section-2"><h2>Document History</h2>
+<p class="content-line">Version No Status Author Date Changes from Previous Version</p>
+<p class="content-line">01 Draft JW July 2009 First release for internal review</p>
+<p class="content-line">02 Revised JW September 2009 Release version</p>
+<p class="content-line">03 Revised KAG October 2009 Revised following external review</p>
+<p class="content-line">04 Final ME 30 October 2009 Final PCIS Support Contractor TRL Crowthorne House Nine Mile Ride Wokingham Berkshire RG40 3GA www.pcis.org.uk</p>
+<p class="content-line">Email: support@ukpms.com</p>
+<p class="content-line">Phone: +44 (0)1344 770480</p>
+<p class="content-line">Fax: +44 (0)1344 770356</p></section>
+<section class="content-section" id="section-4"><h2>1 Data Capture Devices</h2>
+<p class="content-line">Electronic Data Capture Devices (DCDs) or handheld computers are now in common use for all forms of highway inspection and survey. It is strongly advised that UKPMS CVI, FNS and DVI surveys are carried out using an appropriate DCD system. There are various suppliers of software for undertaking UKPMS visual surveys and for a list of suppliers who have an accredited version please visit www.pcis.org.uk for the latest information.</p>
+<p class="content-line">The benefits of using DCDs include improved productivity, on-site help messages and online data validation. Data is also output in the standard UKPMS HMDIF file format for direct loading to a UKPMS system.</p>
+<p class="content-line">This Chapter provides information about the format and objectives of the DCD accreditation test.</p></section>
+<section class="content-section" id="section-5"><h2>2 DCD Accreditation</h2>
+<p class="content-line">The aim of DCD accreditation is to ensure that DCD systems enable UKPMS data to be collected in a consistent way. Survey data gathered through UKPMS are used in performance reporting, benchmarking and asset valuation. Therefore it is important that the data collection software, provided by different suppliers, give consistent and reliable results. It is important to note that DCD accreditation tests the data collection software and not the data collection process, which is part of the UKPMS Visual Survey Accreditation Scheme.</p>
+<p class="content-line">The DCD accreditation test is witnessed by a PCIS Support Contractor representative. It is a live test and unlike previous tests no test data package is issued.</p>
+<p class="content-line">Test data, in the form of a list of defects with chainages and quantities, will be supplied by the PCIS representative on the day of the test. DCD suppliers are expected to input the test data in front of the PCIS representative and submit the appropriate outputs on completion of the tests.</p>
+<p class="content-line">The specific aspects to be tested are determined by the agreed test objectives and these are targeted at the most important parts of UKPMS data collection, and include ALL the types of defects listed within the UKPMS User Manual. The test objectives do not necessarily provide a complete list of the requirements for data collection; the complete requirements are given in the UKPMS User Manual.</p>
+<p class="content-line">The DCD accreditation test is open to anyone who supplies data collection systems for UKPMS. This includes not just commercial organisations, but also authorities who collect the data using systems developed ‘in house’. The DCD supplier is required to test each current commercial version of their software and any preexisting versions still in use. If a DCD supplier issues a new version of their data collection software, then they are required to request a new test using the current</p>
+<p class="content-line">version of the DCD accreditation. Exceptionally if the change is small and can be shown to have no impact on the test results, then the DCD supplier may apply to extend their existing accreditation to the new version.</p>
+<p class="content-line">The DCD accreditation test may be revised periodically (for example, to reflect changes to the UKPMS User Manual). The most recent major change is the inclusion of the new Footway Network Survey (FNS). The Roads Board agree the new principles and objectives associated with changes which are then reflected in the test package itself. Currently accredited DCD suppliers will be informed whenever the requirements are revised, and will be advised whether re-testing or self certification testing is necessary, depending on the revised requirements.</p></section>
+<section class="content-section" id="section-6"><h2>3 The Accreditation Procedure</h2>
+<p class="content-line">The PCIS Support Contractor is currently responsible for the administration of the DCD software accreditation. Full details of the accreditation procedure are available in the document ‘DCD Accreditation – Outline of Test Procedure’ available to download from the PCIS website, www.pcis.org.uk.</p>
+<p class="content-line">There are a number of possible valid approaches to UKPMS data collection systems, and the DCD software accreditation test aims to be flexible enough to provide a meaningful test for each of these. To facilitate this, each DCD supplier is expected to provide background information about their system and, depending on this, the accreditation may be qualified (for instance, limited to use with a specific UKPMS system).</p></section>
+<section class="content-section" id="section-7"><h2>4 Certification</h2>
+<p class="content-line">The test outputs will be checked against reference output data produced by the PCIS Support Contractor. The exact requirements for accreditation will be established during the pre-test dialogue with the PCIS Support Contractor. The DCD software will be required to collect all the data precisely.</p>
+<p class="content-line">A certificate will be issued for each DCD software version that has been accredited and information on which versions of the software have passed and any qualifications will be posted on the PCIS website.</p></section>
+<section class="content-section" id="section-8"><h2>5 DCD Accreditation Objectives – CVI Data Collection</h2>
+<p class="content-line">The objectives are presented in a hierarchical fashion, with a top-level objective followed by more detailed objectives which addresses additional requirements related to the top-level objective.</p>
+<p class="content-line">Data will be collected for all features CW, FW, KB, CT, VG (Note, although UKPMS classifies longitudinal and transverse joints as features, this is just for inventory purposes. Concrete defects are collected using the CW feature).</p>
+<p class="content-line">Data to be collected for the following pavement types:</p>
+<p class="content-line"> CW (Carriageway)</p>
+<p class="content-line">▫ BTCC – bituminous surface, unknown construction.</p>
+<p class="content-line">▫ BP – block paved.</p>
+<p class="content-line">▫ CU – concrete surface, unknown construction.</p>
+<p class="content-line"> FW, CT, VG (Footway, Cycle Track and Verge).</p>
+<p class="content-line">▫ BP – block paved.</p>
+<p class="content-line">▫ BT – bituminous.</p>
+<p class="content-line">▫ FG – flagged.</p>
+<p class="content-line">▫ CR – concrete.</p>
+<p class="content-line"> KERB – kerb.</p>
+<p class="content-line">Data should be collected for both full and minimal XSPs including:</p>
+<p class="content-line"> Different XSP levels for on and off carriageway.</p>
+<p class="content-line"> Some temporary lanes using minimal XSPs (to be handled as a widened carriageway).</p>
+<p class="content-line"> Some temporary lanes using full XSPs.</p>
+<p class="content-line">Defects for each type of parameter will be included, that is:</p>
+<p class="content-line"> Length defects.</p>
+<p class="content-line"> Lane length defects.</p>
+<p class="content-line"> Count defects.</p>
+<p class="content-line"> Area defects.</p>
+<p class="content-line">▫ Check that the ‘to the nearest’ rule is used for the approximation of quarter/half/three-quarter/full.</p>
+<p class="content-line">▫ Check that the ‘Single’ lateral extent is used when appropriate.</p>
+<p class="content-line">Check that edge defects are handled correctly.</p>
+<p class="content-line"> Check that if the defect is within a 0.5m strip and extends as far as the edge then it is booked as an edge defect. It is not booked as a whole carriageway defect in this case.</p>
+<p class="content-line"> Check that if the defect extends to the edge of the carriageway, and beyond 0.5m from the edge then the entire area of defect is booked as a whole carriageway defect, and the area within the 0.5m strip is booked as an edge defect.</p>
+<p class="content-line"> Check that if the defect lies within a 0.5m strip, but does not extend to the edge of the carriageway then it is booked as a whole carriageway defect only (i.e. not as an edge defect).</p>
+<p class="content-line"> Check that edge can be booked in any full XSP valid for CW.</p>
+<p class="content-line">Check that multiple defects can be entered.</p>
+<p class="content-line"> Ensure that different defects can be entered for the same XSP at the same chainage.</p>
+<p class="content-line">Check “not assessed” is entered where appropriate.</p>
+<p class="content-line">Check survey, and section-within-survey parameters are entered correctly.</p>
+<p class="content-line"> Check measured length is entered correctly.</p>
+<p class="content-line">Check that reverse surveys can be handled correctly.</p>
+<p class="content-line">Check that conversion takes place at an appropriate stage i.e. one of the following:</p>
+<p class="content-line"> On the DCD.</p>
+<p class="content-line"> On downloading from the DCD.</p>
+<p class="content-line"> Using a utility.</p>
+<p class="content-line"> As part of a specified UKPMS system. If this option is used, the DCD software will only be accredited for use in conjunction with this system.</p>
+<p class="content-line">Check the conversion calculation for each type of defect, and corresponding to each extent code:</p>
+<p class="content-line"> Length.</p>
+<p class="content-line">▫ Ignore.</p>
+<p class="content-line">▫ Local.</p>
+<p class="content-line">▫ Partial.</p>
+<p class="content-line">▫ General.</p>
+<p class="content-line"> Lane length.</p>
+<p class="content-line">▫ Ignore.</p>
+<p class="content-line">▫ Local.</p>
+<p class="content-line">▫ Partial.</p>
+<p class="content-line">▫ General.</p>
+<p class="content-line"> Count.</p>
+<p class="content-line">▫ Ignore.</p>
+<p class="content-line">▫ Local.</p>
+<p class="content-line">▫ Partial.</p>
+<p class="content-line">▫ General.</p>
+<p class="content-line"> Area.</p>
+<p class="content-line">▫ Ignore.</p>
+<p class="content-line">▫ Local.</p>
+<p class="content-line">▫ Partial.</p>
+<p class="content-line">▫ General.</p>
+<p class="content-line">If the 20m lengths for each defect arising from the conversion have the same extents then it is possible to combine the lengths into longer subsections. It is not compulsory to do this, but because it is advisable (to reduce the amount of data to be stored) the tests will include advice to this effect.</p>
+<p class="content-line">Check that the conversion process handles the end of a section appropriately, as the majority of the final subsections will be less than 20m.</p></section>
+<section class="content-section" id="section-9"><h2>6 DCD Accreditation Objectives - DVI data collection</h2>
+<p class="content-line">The objectives are presented in a hierarchical fashion, with a top-level objective followed by more detailed objectives which address additional requirements related to the top-level objective.</p>
+<p class="content-line">Data to be collected for all features CW, FW, KB, CT, VG.</p>
+<p class="content-line">Note, although UKPMS classifies longitudinal and transverse joints as features, this is just for inventory purposes.</p>
+<p class="content-line">Concrete defects are collected using the CW feature, and then rated using joints.</p>
+<p class="content-line">Data to be collected for all pavement types.</p>
+<p class="content-line"> CW (Carriageway).</p>
+<p class="content-line">▫ BTCC – bituminous surface, unknown construction.</p>
+<p class="content-line">▫ BP – block paved.</p>
+<p class="content-line">▫ CU – concrete surface, unknown construction.</p>
+<p class="content-line"> FW, CT, VG (Footway, Cycle Track and Verge).</p>
+<p class="content-line">▫ BP – block paved.</p>
+<p class="content-line">▫ BT – bituminous.</p>
+<p class="content-line">▫ FG – flagged.</p>
+<p class="content-line">▫ CR – concrete.</p>
+<p class="content-line"> KERB – kerb.</p>
+<p class="content-line">Data should be collected for both full and minimal XSPs including:</p>
+<p class="content-line"> Different XSP levels for on and off carriageway.</p>
+<p class="content-line"> Some temporary lanes using minimal XSPs (to be handled as a widened carriageway).</p>
+<p class="content-line"> Some temporary lanes using full XSPs.</p>
+<p class="content-line">Defects for each type of parameter will be included, that is:</p>
+<p class="content-line"> Length defects.</p>
+<p class="content-line"> Count defects.</p>
+<p class="content-line"> Area defects.</p>
+<p class="content-line"> Depth defects.</p>
+<p class="content-line"> Defects with two parameters: e.g.</p>
+<p class="content-line">▫ Length, Severity.</p>
+<p class="content-line">▫ Direction, Percentage affected.</p>
+<p class="content-line">▫ Length, Number of lanes.</p>
+<p class="content-line">DVI subsection.</p>
+<p class="content-line"> Check that the final subsection can be handled.</p>
+<p class="content-line"> Check that 20m subsection length, and one other subsection length (say 50m) can be handled.</p>
+<p class="content-line"> Check that variable concrete bay length can be handled.</p>
+<p class="content-line">Check that edge defects are handled correctly.</p>
+<p class="content-line"> Check that if the defect is within a 0.5m strip and extends as far as the edge then it is booked as an edge defect. It is not booked as a whole carriageway defect in this case.</p>
+<p class="content-line"> Check that if the defect extends to the edge of the carriageway, and beyond 0.5m from the edge then the entire area of defect is booked as a whole carriageway defect, and the area within the 0.5m strip is booked as an edge defect.</p>
+<p class="content-line"> Check that if the defect lies within a 0.5m strip, but does not extend to the edge of the carriageway then it is booked as a whole carriageway defect only (i.e. not as an edge defect).</p>
+<p class="content-line"> Check that edge can be booked in any full XSP valid for CW.</p>
+<p class="content-line">Check that multiple defects can be entered.</p>
+<p class="content-line">Ensure that different defects can be entered for the same XSP at the same chainage.</p>
+<p class="content-line">Check “not assessed” is entered where appropriate.</p>
+<p class="content-line">Check survey, and section-within-survey parameters are entered correctly.</p>
+<p class="content-line">Check measured length is entered correctly.</p>
+<p class="content-line">Check that reverse surveys can be handled correctly.</p></section>
+<section class="content-section" id="section-10"><h2>7 DCD Accreditation Objectives - HMDIF format and file contents</h2>
+<p class="content-line">The detail of how this objective is handled in each individual case depends on the pre-test dialogue between the DCD supplier and the PCIS Support Contractor.</p>
+<p class="content-line">Evidence will be required that the DCD system can be used to collect both CVI and DVI data to the required standard, but the presentation of the outputs will vary depending on factors such as whether the DCD is linked to a specific UKPMS system.</p>
+<p class="content-line">Check HMDIF format.</p>
+<p class="content-line">This will not be required if the DCD system is only used as part of a UKPMS system which does not require HMDIFs.</p>
+<p class="content-line"> Check that the template is correct.</p>
+<p class="content-line"> Check that line counts are correct.</p>
+<p class="content-line"> Check that the correct record IDs are used.</p>
+<p class="content-line"> Check that the structure of records is correct.</p>
+<p class="content-line"> Check that the records are in the correct order.</p>
+<p class="content-line">Check the file contents for collected data.</p>
+<p class="content-line">CVI data, as collected, will only be checked if the conversion mechanism used by the DCD supplier permits the output of CVI data prior to conversion. Collected data for DVI will always be checked.</p>
+<p class="content-line"> Check survey and section-within-survey parameters are given correctly</p>
+<p class="content-line"> Check defect data is given correctly</p>
+<p class="content-line"> Check that the correct rule set has been used. This will not be an exhaustive check, and so if the rule set has been entered into the DCD using a manual process, the resulting errors may not be trapped.</p>
+<p class="content-line">Check file contents for converted CVI data.</p>
+<p class="content-line"> Check survey and section-within-survey parameters are given correctly.</p>
+<p class="content-line"> Check defect data is given correctly.</p></section>
+<section class="content-section" id="section-11"><h2>8 Issues not included in the current DCD Accreditation</h2>
+<p class="content-line">DCD accreditation does not certify that data is collected to UKPMS standards – it merely tests that the software enables data to be collected to UKPMS standards.</p>
+<p class="content-line">Other issues such as inspector training and other operational issues have an impact on the data collected, and these lie outside the scope of the DCD accreditation scheme. The test only verifies the capability of the software used, and is not a guarantee of the procedures and approach used in the field.</p>
+<p class="content-line">DCD accreditation does not test that when the same defect has a gap of less then 2m, the gap is ignored.</p>
+<p class="content-line">Defect identification</p>
+<p class="content-line"> By inspectors on foot.</p>
+<p class="content-line"> By inspectors in a vehicle.</p>
+<p class="content-line"> By inspectors working from video.</p>
+<p class="content-line">Pavement type identification</p>
+<p class="content-line"> By inspectors on foot.</p>
+<p class="content-line"> By inspectors in a vehicle.</p>
+<p class="content-line"> By inspectors working from video.</p>
+<p class="content-line">Defect measurement</p>
+<p class="content-line"> Using a measuring wheel.</p>
+<p class="content-line"> By eye from a vehicle.</p>
+<p class="content-line"> Taken from a video.</p>
+<p class="content-line">Chainage measurement</p>
+<p class="content-line"> Using a measuring wheel.</p>
+<p class="content-line"> Using a trip meter.</p>
+<p class="content-line"> Using chainages taken from video.</p>
+<p class="content-line">When sections are linked together to form routes, the chainage might be entered for the route as a whole, with software being used to convert this overall chainage to a chainage within the section. We will not test this eventuality, and so cannot check that the software calculates the chainage information correctly for each section.</p>
+<p class="content-line">An understanding of section definitions and conventions (e.g. roundabouts measured clockwise, each side of a dual carriageway to be considered as a separate section).</p>
+<p class="content-line">An understanding of XSP conventions and identification (although we will test that typical XSP codes can be input, and that the correct codes are used when lanes are indicated on a diagram).</p>
+<p class="content-line">Master and partial surveys.</p>
+<p class="content-line">Conversion of CVI data to DVI data to form a pseudo-CVI survey.</p>
+<p class="content-line">Note that HMDIF formats will not be checked if the data collected is linked to a specified UKPMS system which will accept the data in a different format. In this case, the DCD software will only be accredited for use with this UKPMS system.</p>
+<p class="content-line">Inventory Data Collection.</p>
+<p class="content-line">The tests do not check that invalid data cannot be entered, but simply that valid data can be entered and correct output files produced.</p></section>
+<p class="original">Source: <a href="../03_DCD_UKPMS%20Manual_02_03v04.pdf">03_DCD_UKPMS Manual_02_03v04.pdf</a></p>
+</main></body></html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>04_QA_UKPMS Manual_02_04v04</title>
+<style>
+:root{color-scheme:light;--ink:#17212b;--muted:#586777;--line:#d5dde5;--paper:#fff;--wash:#f3f6f9;--accent:#155b82}
+*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1060px;margin:0 auto;padding:32px 24px 64px}header{padding:24px 0;border-bottom:1px solid var(--line);margin-bottom:28px}
+h1{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.25;margin:0 0 8px;overflow-wrap:anywhere}
+.meta{color:var(--muted);font-size:.9rem}.toc{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:18px 22px;margin:24px 0}
+.toc h2{font-size:1.05rem;margin:0 0 8px}.toc ul{margin:0;padding-left:22px;columns:2;column-gap:32px}.toc li{break-inside:avoid}
+a{color:var(--accent);text-underline-offset:2px}.document-intro,.content-section{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:26px 30px;margin:20px 0;scroll-margin-top:16px}
+.content-section h3{font-size:1.08rem;line-height:1.45;margin:22px 0 10px;padding-left:12px;border-left:3px solid var(--accent)}
+.content-section h2{font-size:1.3rem;line-height:1.4;margin:0 0 18px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.secondary-heading{font-size:1.12rem;line-height:1.45;margin:24px 0 8px;padding-left:12px;border-left:3px solid var(--accent)}
+.caption{margin:8px 0 16px;text-align:center;color:var(--muted);font-size:.92rem;font-weight:600;line-height:1.45}
+.caption-marker{color:var(--accent);font-weight:700}
+.toc li.subheading-link{margin-left:1rem;font-size:.95em}
+.text-table tr:first-child td{background:#e8eef3;font-weight:650}
+.content-line{margin:0 0 .55rem;white-space:pre-wrap;overflow-wrap:anywhere}.text-table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:.95rem}
+.text-table td{border:1px solid var(--line);padding:7px 10px;vertical-align:top;white-space:pre-wrap;overflow-wrap:anywhere}
+.original{margin-top:24px;font-size:.9rem;color:var(--muted)}
+@media(max-width:650px){.content-section h3,.secondary-heading{font-size:1rem;margin-top:18px}.caption{font-size:.88rem}main{padding:18px 12px 40px}.document-intro,.content-section{padding:18px 14px}.toc ul{columns:1}.text-table{font-size:.85rem}.text-table td{padding:5px}}
+@media print{body{background:#fff;font-size:11pt}main{max-width:none;padding:0}.toc{break-after:page}.document-intro,.content-section{border:0;border-radius:0;padding:10mm 0;margin:0;break-inside:avoid}.content-section{break-before:page}.content-section h3{font-size:1.08rem;line-height:1.45;margin:22px 0 10px;padding-left:12px;border-left:3px solid var(--accent)}
+.content-section h2{color:#222}.text-table td{border-color:#aaa}a{color:inherit;text-decoration:none}}
+</style></head><body><main>
+<header>
+<h1>04_QA_UKPMS Manual_02_04v04</h1>
+<div class="meta">Converted from <a href="../04_QA_UKPMS%20Manual_02_04v04.pdf">04_QA_UKPMS Manual_02_04v04.pdf</a></div>
+</header>
+<nav class="toc" aria-label="Document headings"><h2>Contents</h2><ul>
+<li><a href="#section-1">Document Information</a></li>
+<li><a href="#section-2">Document History</a></li>
+<li><a href="#section-4">UKPMS Audits</a></li>
+<li><a href="#section-5">Introduction</a></li>
+<li><a href="#section-6">Survey Specification</a></li>
+<li><a href="#section-7">Audit Procedure</a></li>
+<li><a href="#section-8">Audit Team</a></li>
+<li><a href="#section-9">Desk Top Study</a></li>
+<li><a href="#section-10">Inspectors</a></li>
+<li><a href="#section-11">Weather</a></li>
+<li><a href="#section-12">General Considerations</a></li>
+<li><a href="#section-13">Audit Procedure Flow Chart</a></li>
+<li><a href="#section-14">Audit Specification</a></li>
+<li><a href="#section-15">CVI Lateral Extents</a></li>
+<li><a href="#section-16">Audit Report</a></li>
+</ul></nav>
+<div class="document-intro">
+<p class="content-line">Volume 2 Visual Data Collection for UKPMS</p>
+<p class="content-line">Chapter 4: QA &amp; Audit</p></div>
+<section class="content-section" id="section-1"><h2>Document Information</h2>
+<p class="content-line">Title (Sub Title) The UKPMS User Manual</p>
+<p class="content-line">Product Number UKPMS Manual July 2009</p><table class="text-table"><tbody>
+<tr><td>Author</td><td>James Wallis</td></tr>
+<tr><td>Description</td><td>Auditing is recommended to ensure that data are of the highest</td></tr>
+</tbody></table>
+<p class="content-line">accuracy and reject any data which are not of the required standard. Data audit confirms the quality of data is suitable for use in asset management. This document describes the best practice in carrying out audits.</p></section>
+<section class="content-section" id="section-2"><h2>Document History</h2>
+<p class="content-line">Version Status Author Date Changes from Previous Version No</p>
+<p class="content-line">01 Draft JW July 2009 First release for internal review</p>
+<p class="content-line">02 Revised JW September 2009 Release version</p>
+<p class="content-line">03 Revised KAG October 2009 Revised following external review</p>
+<p class="content-line">04 Final ME 30 October 2009 Final PCIS Support Contractor TRL Crowthorne House Nine Mile Ride Wokingham Berkshire RG40 3GA www.pcis.org.uk</p>
+<p class="content-line">Email: support@ukpms.com</p>
+<p class="content-line">Phone: +44 (0)1344 770480</p>
+<p class="content-line">Fax: +44 (0)1344 770356</p></section>
+<section class="content-section" id="section-4"><h2>1 UKPMS Audits</h2>
+<p class="content-line">This chapter is intended to provide users of UKPMS data with the information required to conduct audits of UKPMS visual surveys in an accurate and consistent manner.</p>
+<p class="content-line">Managers and Engineers with responsibility for procuring and programming UKPMS visual surveys should also make reference to this chapter within any visual survey tender documentation</p></section>
+<section class="content-section" id="section-5"><h2>2 Introduction</h2>
+<p class="content-line">Improvements in the accuracy and consistency of UKPMS visual surveys have been achieved through the introduction of requirements for inspector and software accreditation. Further information is provided in Chapter 2 Inspector Accreditation and Chapter 3 DCD Software and Accreditation in Volume 2 of this UKPMS User Manual.</p>
+<p class="content-line">UKPMS data is used in the production of performance reporting, benchmarking and asset valuation etc.; UKPMS users have recognised the importance of this information and have noted a number of issues they have encountered, including:</p>
+<p class="content-line"> Incorrect recording of defects.</p>
+<p class="content-line"> Errors in the estimation and/or recording of defect extents.</p>
+<p class="content-line"> Use of the wrong cross sectional position codes.</p>
+<p class="content-line"> Recording surveys against the wrong road section.</p>
+<p class="content-line"> Apparent improvements in road condition data even though no maintenance treatments have been carried out.</p>
+<p class="content-line">Such errors create a misrepresentation of the condition of a road network. They can adversely affect the rating systems used by Local Authorities and lead to inappropriate allocation of scheme funding and the design of ineffective treatments. Audits are therefore seen as essential to ensure the integrity of supplied data.</p>
+<p class="content-line">At present, visual survey data can be the subject of two separate audit regimes; the survey contractor’s and the Local Authority’s. This chapter is intended to make recommendations and to support local authorities who do not have an audit regime in place. Where an audit regime is in place this chapter does not take precedence, although there may be benefits in adopting some of the items within this chapter.</p>
+<p class="content-line">It is recommended that those undertaking audits of UKPMS surveys be accredited in accordance with Chapter 2 Inspector Accreditation in Volume 2 of this UKPMS User Manual. As a minimum the auditor should have the “Inspector Accreditation – Auditor” certificate.</p></section>
+<section class="content-section" id="section-6"><h2>3 Survey Specification</h2>
+<p class="content-line">In the experience of the PCIS Support Team, many of the problems experienced during a visual survey audit can be attributed to the way in which the original survey was procured, specified and managed. It is important that these surveys are specified correctly, further information on survey procurement is available from the PCIS web site. This information will also be of relevance to organisations that conduct their surveys internally.</p></section>
+<section class="content-section" id="section-7"><h2>4 Audit Procedure</h2>
+<p class="content-line">An audit is a review of a system, document, organisation (or other entity) that is usually conducted by an independent third party. Visual survey data audits are intended to verify that a survey was completed according to the requirements of this Volume 2 of the UKPMS User Manual and any subsequent updates, amendments or Technical Guidance Notes.</p></section>
+<section class="content-section" id="section-8"><h2>5 Audit Team</h2>
+<p class="content-line">The audit team should consist of accredited UKPMS visual survey inspectors who shall meet the following minimum criteria:</p>
+<p class="content-line"> They should be independent of the other parties and have an unbiased view.</p>
+<p class="content-line"> They will be experienced practitioners in the type of survey under audit.</p>
+<p class="content-line"> They should, as a minimum, be accredited in auditing</p>
+<p class="content-line"> They must be dedicated to assisting the inspector by providing guidance and advice.</p></section>
+<section class="content-section" id="section-9"><h2>6 Desk Top Study</h2>
+<p class="content-line">It is recommended that a preliminary desk-top study is undertaken to determine which inspectors have collected the data and the weather conditions at the time of the surveys.</p></section>
+<section class="content-section" id="section-10"><h2>7 Inspectors</h2>
+<p class="content-line">A record in the HMDIF file includes the inspector’s initials. It is important that the audit includes a representative cross-section of the survey data collected by all inspectors. This will enable consistency issues across the network to be highlighted.</p>
+<p class="content-line">The survey data under audit is required to be carried out by an accredited inspector.</p>
+<p class="content-line">If the inspector is not accredited then the section will be automatically “Rejected”.</p></section>
+<section class="content-section" id="section-11"><h2>8 Weather</h2>
+<p class="content-line">Weather conditions at the time of a survey can influence the accuracy of the recorded data. Consideration needs to be given to the original weather conditions when undertaking an audit. A record in the HMDIF file includes the date on 1 which the survey was conducted. Historical weather records can then be referenced to determine the conditions at the time of the survey. Table 1 shows the type of data normally included within the audit report.</p>
+<p class="content-line">Road Date Inspector Weather Conditions Section Inspected Original Survey Audit Survey A123456/00 20/06/05 JW Warm Sunny Warm Sunny</p><p class="content-line caption"><span class="caption-marker">Table 1</span> Weather records for audit report</p></section>
+<section class="content-section" id="section-12"><h2>9 General Considerations</h2>
+<p class="content-line">The initial stages of the audit will determine whether the correct documentation is being used and that the required accreditations are in place; i.e.:</p>
+<p class="content-line"> The surveyor being audited is accredited. Further information is provided in</p>
+<p class="content-line">Chapter 2 Inspector Accreditation in Volume 2 of this UKPMS User Manual.</p>
+<p class="content-line"> The inspector carrying out the audits is accredited. Further information is provided in Chapter 2 Inspector Accreditation in Volume 2 of this UKPMS User Manual.</p>
+<p class="content-line"> The surveyor being audited has used accredited software. Further information is provided in Chapter 3 DCD Software and Accreditation in</p>
+<p class="content-line">Volume 2 of this UKPMS User Manual. (This can be checked on the PCIS website www.pcis.org.uk)</p>
+<p class="content-line"> The inspector is aware of the requirements of Volume 2 of the UKPMS User Manual (including the requirements of this Chapter).</p>
+<p class="content-line"> The inspector is aware of the permitted tolerances in survey accuracy.</p></section>
+<section class="content-section" id="section-13"><h2>10 Audit Procedure Flow Chart</h2>
+<p class="content-line">The major component of the survey audit is the site visit. Figure 1 shows the logic to be followed by the audit team. Permitted tolerances in the accuracy of recorded defects (i.e. X and Y in Figure 1) are described in Section 11.</p>
+<p class="content-line">An audit report will be produced at the end of the process. This is addressed in Section 13 below.</p>
+<p class="content-line">1 The following website provides historic weather records (other websites are also available):www.bbc.co.uk/weather/ukweather/year_review</p><p class="content-line caption"><span class="caption-marker">Figure 1</span> Audit procedure</p></section>
+<section class="content-section" id="section-14"><h2>11 Audit Specification</h2>
+<p class="content-line">The X and Y tolerances in <span class="caption-marker">Figure 1</span> will vary according to road category and require input from individual Local Authorities. Table 2 provides a typical structure into which values for X and Y can be input. It should be noted that tolerances will differ according to the type of survey under audit. You may wish not to break the defects into groups at all; this is left to local needs.</p>
+<p class="content-line">The “Key” defects for CVI &amp; DVI surveys are:</p>
+<p class="content-line"> Wheel track cracking (CVI &amp; DVI)</p>
+<p class="content-line"> Wearing coarse deterioration (CVI)</p>
+<p class="content-line"> Settlement/subsidence (CVI &amp; DVI)</p>
+<p class="content-line"> Whole carriageway major cracking (DVI) Defect Discrepancy Sub- Section Group Section Tolerance Tolerance Y X “Key” Defect recorded in audit survey *** *** defects but missing from original survey CVI &amp; DVI Defect recorded in original *** *** survey but not encountered in audit survey Differences in measured *** *** attributes (Area, Length, Depth) Other Defect recorded in audit survey *** *** Carriageway but missing from original survey Defects Defect recorded in original *** *** CVI &amp; DVI survey but not encountered in audit survey Differences in measured *** *** attributes (Area, Length, Depth) Off- Defect recorded in audit survey *** *** Carriageway but missing from original survey Defects Defect recorded in original *** ***</p><table class="text-table"><tbody>
+<tr><td>CVI, FNS &amp;</td><td>survey but not encountered in</td></tr>
+<tr><td>DVI</td><td>audit survey</td></tr>
+</tbody></table>
+<p class="content-line">Differences in measured *** *** attributes (Area, Length, Depth) Key:- *** Local Authority to specify</p><p class="content-line caption"><span class="caption-marker">Table 2</span> Permitted tolerances for survey audit</p></section>
+<section class="content-section" id="section-15"><h2>12 CVI Lateral Extents</h2>
+<p class="content-line">Chapter 7 in Volume 2 of this UKPMS User Manual provides guidance on the recording of the lateral extent of (“Area”) defects encountered during CVI surveys.</p>
+<p class="content-line">The definitions are:</p>
+<p class="content-line">‘Full’ Affects whole width of carriageway or lane.</p>
+<p class="content-line">‘&#190;’ Affects approximately three-quarters of the width of the carriageway or lane.</p>
+<p class="content-line">‘&#189;’ Affects approximately one half of the width of the carriageway or lane.</p>
+<p class="content-line">‘&#188;’ Affects approximately one quarter of the width of the carriageway or lane.</p>
+<p class="content-line">‘Single’ Less than 0.5m in width.</p>
+<p class="content-line">At the time of the original survey, the inspector will have recorded the start and end chainage of a particular defect and will have estimated the lateral extent according to the above. From this information it is possible to estimate the percentage area of the carriageway (or lane) that is affected by a particular defect.</p>
+<p class="content-line">When the raw data is processed within UKPMS these percentages are calculated and summarised by describing the extent as being either ‘Local’, ‘Partial’ or ‘General’ according to the following category bands:</p><table class="text-table"><tbody>
+<tr><td>‘Local’</td><td>Defect extends over 5 to 20% of the carriageway area</td></tr>
+<tr><td>‘Partial’</td><td>Defect extends over 20 to 40% of the carriageway area</td></tr>
+<tr><td>‘General’</td><td>Defect extends over more than 40% of the carriageway area</td></tr>
+</tbody></table>
+<p class="content-line">It is likely the audit team will review processed data only. Their assessment of the accuracy of the recorded extent will therefore be based upon the above categories.</p></section>
+<section class="content-section" id="section-16"><h2>13 Audit Report</h2>
+<p class="content-line">The audit of an individual section results in the survey data being “Accepted” or “Rejected” according to the criteria provided in Section 10 above. An audit report will be produced and agreed by the audit team before being made available to all parties. The survey contractor will have the opportunity to comment on the report and to discuss any factual inaccuracies with the audit team.</p>
+<p class="content-line">It is recommended that a simple audit summary report is produced in a similar format to that shown in <span class="caption-marker">Table 3</span>. Further details will be required if sections have failed. Site notes should be retained and a brief paragraph should be written explaining the findings from the audit, an example is shown in <span class="caption-marker">Figure 2</span>.</p>
+<p class="content-line">Road Survey Comments Section Satisfactory</p><table class="text-table"><tbody>
+<tr><td>A123456/10</td><td></td><td>See Notes</td></tr>
+<tr><td>A123456/15</td><td></td><td>See Notes some minor</td></tr>
+</tbody></table>
+<p class="content-line">mistakes <span class="caption-marker">Table 3</span> Sample audit summary report A123456/10 The auditor has noted minor fretting in localised areas throughout the section and some transverse cracking at chainage 1050 – 1250.</p>
+<p class="content-line">The inspector has recorded wheel track cracking, major fretting and transverse cracking throughout the section.</p>
+<p class="content-line">The auditor understands why the contractor has recorded Major fretting but cannot explain why there is so much wheel track cracking and reflective cracking.</p>
+<p class="content-line">Due to this the auditor has rejected this section.</p>
+<p class="content-line caption"><span class="caption-marker">Figure 2</span> Sample notes</p></section>
+<p class="original">Source: <a href="../04_QA_UKPMS%20Manual_02_04v04.pdf">04_QA_UKPMS Manual_02_04v04.pdf</a></p>
+</main></body></html>

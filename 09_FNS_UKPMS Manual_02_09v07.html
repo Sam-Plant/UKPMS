@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>09_FNS_UKPMS Manual_02_09v07</title>
+<style>
+:root{color-scheme:light;--ink:#17212b;--muted:#586777;--line:#d5dde5;--paper:#fff;--wash:#f3f6f9;--accent:#155b82}
+*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1060px;margin:0 auto;padding:32px 24px 64px}header{padding:24px 0;border-bottom:1px solid var(--line);margin-bottom:28px}
+h1{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.25;margin:0 0 8px;overflow-wrap:anywhere}
+.meta{color:var(--muted);font-size:.9rem}.toc{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:18px 22px;margin:24px 0}
+.toc h2{font-size:1.05rem;margin:0 0 8px}.toc ul{margin:0;padding-left:22px;columns:2;column-gap:32px}.toc li{break-inside:avoid}
+a{color:var(--accent);text-underline-offset:2px}.document-intro,.content-section{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:26px 30px;margin:20px 0;scroll-margin-top:16px}
+.content-section h3{font-size:1.08rem;line-height:1.45;margin:22px 0 10px;padding-left:12px;border-left:3px solid var(--accent)}
+.content-section h2{font-size:1.3rem;line-height:1.4;margin:0 0 18px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.secondary-heading{font-size:1.12rem;line-height:1.45;margin:24px 0 8px;padding-left:12px;border-left:3px solid var(--accent)}
+.caption{margin:8px 0 16px;text-align:center;color:var(--muted);font-size:.92rem;font-weight:600;line-height:1.45}
+.caption-marker{color:var(--accent);font-weight:700}
+.toc li.subheading-link{margin-left:1rem;font-size:.95em}
+.text-table tr:first-child td{background:#e8eef3;font-weight:650}
+.content-line{margin:0 0 .55rem;white-space:pre-wrap;overflow-wrap:anywhere}.text-table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:.95rem}
+.text-table td{border:1px solid var(--line);padding:7px 10px;vertical-align:top;white-space:pre-wrap;overflow-wrap:anywhere}
+.original{margin-top:24px;font-size:.9rem;color:var(--muted)}
+@media(max-width:650px){.content-section h3,.secondary-heading{font-size:1rem;margin-top:18px}.caption{font-size:.88rem}main{padding:18px 12px 40px}.document-intro,.content-section{padding:18px 14px}.toc ul{columns:1}.text-table{font-size:.85rem}.text-table td{padding:5px}}
+@media print{body{background:#fff;font-size:11pt}main{max-width:none;padding:0}.toc{break-after:page}.document-intro,.content-section{border:0;border-radius:0;padding:10mm 0;margin:0;break-inside:avoid}.content-section{break-before:page}.content-section h3{font-size:1.08rem;line-height:1.45;margin:22px 0 10px;padding-left:12px;border-left:3px solid var(--accent)}
+.content-section h2{color:#222}.text-table td{border-color:#aaa}a{color:inherit;text-decoration:none}}
+/* Spreadsheet defect reference */
+.defect-reference-intro{padding:14px 18px;background:#edf3f7;border-left:4px solid var(--accent);border-radius:4px;line-height:1.55}
+.defect-group{margin:26px 0 32px}
+.defect-group h3{margin:0 0 10px;color:#243b53;font-size:1.08rem}
+.defect-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:7px}
+.defect-table{width:100%;border-collapse:collapse;font-size:.94rem}
+.defect-table th,.defect-table td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.5}
+.defect-table th{background:#e8eef3;color:#263746;font-weight:700}
+.defect-table tbody tr:nth-child(even){background:#f7f9fb}
+.defect-table tbody tr:last-child td{border-bottom:0}
+.defect-name{font-weight:650;min-width:190px}
+.defect-code{display:inline-block;padding:2px 8px;border-radius:5px;background:#e8eef3;color:#173b57;font-size:.9rem;font-weight:700;letter-spacing:.03em}
+.defect-description{min-width:320px}
+.source-details{margin-top:24px;border:1px solid var(--line);border-radius:7px;background:#fbfcfd}
+.source-details summary{padding:13px 16px;color:var(--accent);font-weight:700;cursor:pointer}
+.source-details-content{padding:4px 16px 16px;border-top:1px solid var(--line)}
+@media(max-width:650px){.defect-table{min-width:680px}.defect-table th,.defect-table td{padding:8px}.defect-description{min-width:300px}}
+@media print{.defect-group{break-inside:avoid}.defect-table tr{break-inside:avoid}.source-details[open] .source-details-content{display:block}}</style></head><body><main>
+<header>
+<h1>09_FNS_UKPMS Manual_02_09v07</h1>
+<div class="meta">Converted from <a href="../09_FNS_UKPMS%20Manual_02_09v07.pdf">09_FNS_UKPMS Manual_02_09v07.pdf</a></div>
+</header>
+<nav class="toc" aria-label="Document headings"><h2>Contents</h2><ul>
+<li><a href="#section-1">Document Information</a></li>
+<li><a href="#section-2">Document History</a></li>
+<li><a href="#section-4">Introduction</a></li>
+<li><a href="#section-5">Context</a></li>
+<li><a href="#section-6">Overview of FNS Survey Procedure</a></li>
+<li><a href="#section-7">Processing FNS in UKPMS</a></li>
+<li><a href="#section-8">Using the FNS for Reporting Performance</a></li>
+<li><a href="#section-9">Accreditation to Support FNS</a></li>
+<li><a href="#section-10">Frequently Asked Questions</a></li>
+<li><a href="#section-11">Detailed FNS Listing</a></li>
+<li><a href="#section-12">FNS Defect Definitions and Photographs</a></li>
+</ul></nav>
+<div class="document-intro">
+<p class="content-line">Volume 2 Visual Data Collection for UKPMS</p>
+<p class="content-line">Chapter 9: Footway Network Survey (FNS)</p></div>
+<section class="content-section" id="section-1"><h2>Document Information</h2>
+<p class="content-line">Title (Sub Title) The UKPMS User Manual</p>
+<p class="content-line">Product Number UKPMS Manual March 2010</p><table class="text-table"><tbody>
+<tr><td>Authors</td><td>Andy Pickett and Andrew Gallagher</td></tr>
+<tr><td>Description</td><td>This chapter describes the UKPMS Footway Network Survey</td></tr>
+</tbody></table>
+<p class="content-line">(FNS) and is intended for the information of UKPMS users and UKPMS system developers</p></section>
+<section class="content-section" id="section-2"><h2>Document History</h2>
+<p class="content-line">Version Status Author Date Changes from Previous Version No</p>
+<p class="content-line">01 Draft JW July 2009 First draft for internal review</p>
+<p class="content-line">02 Final JW August 2009 Release version for external comment</p><table class="text-table"><tbody>
+<tr><td>03</td><td>Review KAG 16 Oct 2009 Internal review and comment</td></tr>
+<tr><td>04</td><td>Review CB 20 Oct 2009 Technical review and comment</td></tr>
+</tbody></table>
+<p class="content-line">05 Final ME 30 Oct 2009 Final for release</p><table class="text-table"><tbody>
+<tr><td>06</td><td>Draft KAG 05 Jan 2010 Incorporating TN48 text</td></tr>
+<tr><td>07</td><td>Revised KAG 02 Mar 2010 Amendments following review</td></tr>
+</tbody></table>
+<p class="content-line">PCIS Support Contractor TRL Crowthorne House Nine Mile Ride Wokingham Berkshire RG40 3GA www.pcis.org.uk</p>
+<p class="content-line">Email: support@ukpms.com</p>
+<p class="content-line">Phone: +44 (0)1344 770480</p>
+<p class="content-line">Fax: +44 (0)1344 770356</p></section>
+<section class="content-section" id="section-4"><h2>1 Introduction</h2>
+<p class="content-line">The Footway and Cycletrack Management Group (FCMG) has developed the Footway Network Survey (FNS) to meet local authorities’ need for a comprehensive survey of the condition of their footway networks to support effective asset management. This document gives an overview of the new survey for users.</p>
+<p class="content-line">In summary, the survey is a continuous survey. The inspector reports the condition of the footway in one of four condition levels. The levels are:</p>
+<p class="content-line">1. As new (AN) (condition level 1)</p>
+<p class="content-line">2. Aesthetically impaired (AI) (condition level 2)</p>
+<p class="content-line">3. Functionally impaired (FI) (condition level 3)</p>
+<p class="content-line">4. Structurally unsound (SU) (condition level 4) The four condition levels reported for FNS have been defined to ensure broad consistency with the other UKPMS footway surveys, CVI and DVI.</p>
+<p class="content-line">The UKPMS FNS is intended to enable comparatively rapid assessment of the condition of the footway network, compared with a more detailed DVI survey, by assessing a limited range of broadly defined defects, and by optionally recording “lateral” extents, rather than measurements of defect dimensions.</p>
+<p class="content-line">It is intended to give a more comprehensive assessment of the condition of the footway network, compared with a driven or walked CVI survey, by continuously recording the condition of the footway, and with an additional category of defect, Aesthetic Impairment.</p>
+<p class="content-line">It is intended that the FNS is used as a network condition tool to identify where more detailed information may be required to support and validate treatment decisions and scheme identification; it may also be used on a cyclical basis to identify those parts of the network where more detailed assessment is required.</p>
+<p class="content-line">The FNS records measured lengths. The FNS is variable chainage-related, i.e.</p>
+<p class="content-line">the lengths of a feature which are affected by a defect (are in a condition level) are defined by the actual start and end chainages. The FNS is also sectionrelated, which means that for any given defect the maximum defect length that can be recorded is the length of the section.</p>
+<p class="content-line">There are four possible variants of the FNS. Users should be aware that, as currently specified within UKPMS, the results from the four variants are NOT INTERCHANGEABLE or DIRECTLY COMPARABLE.</p>
+<p class="content-line">The four variants are compared in <span class="caption-marker">Table 9.1</span>:</p>
+<p class="content-line">• The basic survey. (The basic survey is a simple linear survey, where condition levels are collected continuously along a footway, but pavement type is not collected).</p>
+<p class="content-line">• An enhanced survey option1. (A basic survey enhanced by the collection of pavement type)</p>
+<p class="content-line">• An enhanced survey option2. (A basic survey enhanced by recording the lateral extent of condition, but pavement type is not collected)</p>
+<p class="content-line">• An enhanced survey option3. (A basic survey enhanced by recording both the lateral extent of condition, and the pavement type) <span class="caption-marker">Table 9.1</span> Comparing variants of the Footway Network Survey Footway Network Without lateral extents With lateral extents Survey VARIANTS</p><table class="text-table"><tbody>
+<tr><td>Unrecorded pavement basic survey</td><td>enhanced survey option</td></tr>
+<tr><td>type</td><td>2</td></tr>
+</tbody></table>
+<p class="content-line">Recorded pavement type enhanced survey option enhanced survey option</p>
+<p class="content-line">1 3 The differences between the results from the four variants are explained in section 5.5.</p></section>
+<section class="content-section" id="section-5"><h2>2 Context</h2>
+<p class="content-line">The UK Roads Board’s Footways and Cycletrack Management Group (FCMG) has developed and tested the Footway Network Survey (FNS) which is being implemented within UKPMS. The FNS is intended to be a primary condition survey of footways. Its cost-effectiveness should allow authorities to apply it to the whole of their footway network sufficiently frequently to support performance and asset management. It will also allow the assessment and targeting of maintenance schemes and help to identify where more detailed investigations may be required.</p>
+<p class="content-line">Whilst the FNS does not replace the existing visual surveys within UKPMS, it is anticipated that over time the FNS will provide a more effective alternative to the CVI survey as the main network level survey of footways. Users may prefer to continue to carry out selective DVI surveys to provide more detailed information, either at locations identified as potential maintenance schemes by FNS or on high use or high priority footways.</p>
+<p class="content-line">It was not been possible to carry out extensive testing of the treatment rules in time to incorporate them within UKPMS so that they are available to users in April 2010. Consequently, it is intended that they will be reviewed during 2010, in the light of maintenance practitioner experience and feedback from their application to local authority footway networks, and that an updated set of treatment rules should be produced by April 2011.</p>
+<p class="content-line">The FNS is intended to:</p>
+<p class="content-line">• Provide a cost-effective network-level survey that can be applied on all footways.</p>
+<p class="content-line">• Allow users to identify those sections of the footway network that require maintenance.</p>
+<p class="content-line">• Include an assessment of quality of appearance of the footway, in addition to serviceability and structure.</p>
+<p class="content-line">• Enable reporting similar to that used for carriageways (for example red/amber/green) both as headline measures for the whole network or sub-network, and for mapping local condition.</p>
+<h3 class="secondary-heading">2.1 Coverage</h3><p class="content-line">The FCMG has recommended that, as a minimum, category 1, 1A and 2 footways should be surveyed every 2 years, and category 3 and 4 footways every</p>
+<p class="content-line">4 years.</p></section>
+<section class="content-section" id="section-6"><h2>3 Overview of FNS Survey Procedure</h2>
+<p class="content-line">The FNS is carried out on foot and will normally be carried out by two surveyors, although it may be possible for a single surveyor to carry out the survey where local health and safety guidelines permit. As it is a walked survey, productivity is likely to be lower than of a driven CVI survey. The trials carried out as part of the development of the survey showed an increase in productivity compared with DVI surveys, with typical outputs of between 6 and 12km per day.</p>
+<p class="content-line">Survey productivity will depend on a number of factors, including the experience of the surveyors, the condition of the footway and the functionality and usability of the data capture software being used. Ideally, such software would interface with recording devices that allow information on location to be recorded automatically, allowing the surveyor to rapidly “toggle” between the FNS condition categories without having to enter distance information. The FCMG has discussed the development of such hardware and software with software providers to encourage the development of such hardware and software to maximise survey productivity.</p>
+<p class="content-line">Kerb defects are not included in the FNS, except to the extent to which they form part of the walking surface of a footway, in which case they should be included as part of the assessment of that footway.</p>
+<p class="content-line">Surveys are designed to be carried out on a “linear” basis, by a single surveyor walking along a footway, referenced to chainages within a UKPMS section.</p>
+<p class="content-line">The surveyor will normally use a continually-recording measuring wheel to determine chainage. For practical, and health and safety, reasons surveyors may choose to work in pairs, with one recording the footway on one side of the road, and another the footway on the other side.</p>
+<p class="content-line">Under the FNS, the footway is categorised into one of four condition levels (or “defects”) as described in Table 9.2 below. It is intended that the survey will generally be carried out using hand-held Data Capture Devices (DCDs) and inspectors will “toggle” between the four condition levels as they traverse the footway. It is expected that this process will be facilitated within the software, in order to minimise the number of key presses and simplify the inspector’s task.</p>
+<p class="content-line"><span class="caption-marker">Table 9.2</span> Footway Network Survey Condition Levels Condition Level Description Examples</p>
+<p class="content-line">1. As New Footways that have no defects Brand new or recently and are in essentially “as new” reconstructed footway condition.</p>
+<p class="content-line">Equivalent to “Not Defective” in CVI and DVI.</p>
+<p class="content-line">2. Aesthetically Lengths of footway that are in Sound footways with patching Impaired sound condition but have reduced Modular footways with sound</p><table class="text-table"><tbody>
+<tr><td>visual attractiveness though a</td><td>bituminous patches</td></tr>
+<tr><td>combination of mismatched</td><td>Modular footways with elements</td></tr>
+<tr><td>materials and patching.</td><td>of different colour/age/material</td></tr>
+<tr><td>No equivalent in CVI and DVI</td><td>Faded bituminous materials</td></tr>
+<tr><td>surveys.</td><td>(especially coloured bituminous)</td></tr>
+</tbody></table>
+<table class="text-table"><tbody>
+<tr><td>3. Functionally</td><td>Lengths of footway with surface Cracked but level flags/blocks</td></tr>
+<tr><td>Impaired</td><td>deterioration that are structurally Minor surface</td></tr>
+</tbody></table>
+<p class="content-line">sound. deterioration/fretting/fatting Equivalent to the Minor footway defects in CVI &amp; DVI surveys.</p><table class="text-table"><tbody>
+<tr><td>4. Structurally</td><td>Lengths of footway with defects Cracked and/or uneven flags</td></tr>
+<tr><td>Unsound</td><td>affecting both the surface and the Major fretting and potholing</td></tr>
+</tbody></table>
+<p class="content-line">structure. Major cracking Equivalent to the Major footway Poor shape etc.</p>
+<p class="content-line">defects in CVI &amp; DVI surveys.</p>
+<p class="content-line">The condition levels apply to all types of footway construction, although the detailed definitions for each condition level differ by construction type. This has benefits in terms of survey simplicity and productivity (in that inspectors do not have to record changes in construction over short lengths in the basic survey). It also allows performance, condition and need for treatment to be analysed and reported independently of footway construction. Where an authority has an inventory of footway widths and construction types within UKPMS, these will be applied to the defects during processing, thus enhancing the usefulness of the condition data.</p>
+<p class="content-line">Where footways are present they are always recorded as having a condition level, even where there are no defects, in which case they are recorded as being in “as new” condition. This removes the need for a basic footway inventory to be collected for analysis purposes, as was required for deriving BV187 data from DVI, and replaces the “not defective” defect within UKPMS.</p>
+<p class="content-line">Codes have also been provided to allow Cycle tracks and Paved Verges to be assessed using the FNS, and are detailed in Table 9.3 below and in the Section 8 and Section 9; for this first implementation of the FNS these use exactly the same condition levels and definitions and are processed using the same rules that apply to footways.</p>
+<p class="content-line">The condition level is taken as indicative of the whole footway width on the basis that, at the coarse level at which the survey is designed, the condition level will generally be consistent across a footway and in any case, except on very wide footways, treatments will generally apply to the whole width of the footway. Where condition does vary across the footway, surveyors are instructed to record the “worst” condition level that applies, on the basis that this will generally be the determinant for treatment.</p>
+<p class="content-line">Optionally, in an enhanced survey, using option2 or option3, for condition levels 3 (functional impairment) and 4 (structurally unsound), the extent of the width of the footway that is affected is also recorded, as 25%, 50% or 100%.</p>
+<h3 class="secondary-heading">3.1 The Basic Survey</h3><p class="content-line">For the basic survey the condition level recorded at a particular location applies to the whole of the footway width at that location. At the coarse level at which the survey is designed to operate, condition level will generally be consistent across a footway and, in any case, treatments will generally be applied to the whole width of the footway except on very wide footways.</p>
+<p class="content-line">Where condition does vary across the footway, surveyors are instructed to record the “worst” condition level that applies, as this will generally determine the treatment required.</p>
+<p class="content-line">Note that, although the Basic survey is carried out without recording lateral extent, these are automatically added as default extents to the survey HMDIF prior to loading the survey data to UKPMS.</p>
+<h3 class="secondary-heading">3.2 Enhancements to the Basic Survey</h3><h3 class="secondary-heading">3.2.1 Recording Pavement (Surface Construction) Type</h3><p class="content-line">The surface construction types in the table below are those already included in the UKPMS model (as “pavement type”), and are applied as described in <span class="caption-marker">Table 9.3</span>.</p>
+<p class="content-line caption"><span class="caption-marker">Table 9.3</span> Footway pavement (surface construction) type</p><table class="text-table"><tbody>
+<tr><td>Pavement Type</td><td>Comprising</td></tr>
+<tr><td>Unknown</td><td>All surface types</td></tr>
+<tr><td>Bituminous</td><td>Fully Flexible</td></tr>
+</tbody></table>
+<p class="content-line">Bituminous Surface Layer (&gt;20mm) Flagged Concrete flagstones Stone flagstone Small element flagstones, Block Paved Clay Blocks Concrete Blocks Cobbles Concrete Jointed Concrete Unjointed Concrete Surface dressed/treated concrete The FNS is normally collected (in the basic survey) using the unknown pavement type; that is recording the condition levels independently of the surface construction of the footway being inspected. If a footway inventory is available within UKPMS, and if this is utilised when the FNS is processed, the rules appropriate to specific pavement types will be applied.</p>
+<p class="content-line">Optionally, users may record the pavement type during the survey, by recording the appropriate defect codes. In instances where the surface type of the footways varies from place to place along the section, this will have an adverse impact on survey productivity.</p>
+<p class="content-line">Codes for all of the various footway surface types within UKPMS have been defined for the FNS survey to allow users to record surface construction types as part of the defect code.</p>
+<p class="content-line">The descriptions of the defect codes for all of the possible pavement types supported by UKPMS are set out in <span class="caption-marker">Table 9.4</span>.</p>
+<p class="content-line"><span class="caption-marker">Table 9.4</span> FNS defect codes by pavement (surface construction) type Pavement Footway Hard Cycle Defect Type Description Type Paved Track Verge Defect Code Bituminous FBAN VBAN YBAN As New</p><table class="text-table"><tbody>
+<tr><td>FBAI</td><td>VBAI</td><td>YBAI Aesthetically Impaired</td></tr>
+<tr><td>FBFI</td><td>VBFI</td><td>YBFI Functionally Impaired</td></tr>
+</tbody></table>
+<p class="content-line">FBSU VBSU YBSU Structurally Unsound Concrete FCAN VCAN YCAN As New</p><table class="text-table"><tbody>
+<tr><td>FCAI</td><td>VCAI</td><td>YCAI Aesthetically Impaired</td></tr>
+<tr><td>FCFI</td><td>VCFI</td><td>YCFI Functionally Impaired</td></tr>
+</tbody></table>
+<p class="content-line">FCSU VCSU YCSU Structurally Unsound Flagged FFAN VFAN YFAN As New</p><table class="text-table"><tbody>
+<tr><td>FFAI</td><td>VFAI</td><td>YFAI Aesthetically Impaired</td></tr>
+<tr><td>FFFI</td><td>VFFI</td><td>YFFI Functionally Impaired</td></tr>
+<tr><td>FFSU</td><td>VFSU</td><td>YFSU Structurally Unsound</td></tr>
+</tbody></table>
+<p class="content-line">Block Paved FKAN VKAN YKAN As New FKAI VKAI YKAI Aesthetically Impaired FKFI VKFI YKFI Functionally Impaired FKSU VKSU YKSU Structurally Unsound Unknown FUAN VUAN YUAN As New</p><table class="text-table"><tbody>
+<tr><td>FUAI</td><td>VUAI</td><td>YUAI Aesthetically Impaired</td></tr>
+<tr><td>FUFI</td><td>VUFI</td><td>YUFI Functionally Impaired</td></tr>
+</tbody></table>
+<p class="content-line">FUSU VUSU YUSU Structurally Unsound 3.2.2 Recording Lateral extent of condition (defect) Users also have the option of recording a lateral extent as an approximation of footway width. The options for extent for the enhanced survey are set out in <span class="caption-marker">Table 9.5</span>.</p>
+<p class="content-line">Note that, although the Basic survey is carried out without recording lateral extent, these are automatically added as default extents to the survey HMDIF prior to loading to UKPMS.</p>
+<p class="content-line"><span class="caption-marker">Table 9.5</span> Lateral extent of condition (defect) Condition Description Valid Extents Basic Survey Level Default Extent</p>
+<p class="content-line">1 As New 100% 100%</p>
+<p class="content-line">2 Aesthetically Impaired 100% 100%</p><table class="text-table"><tbody>
+<tr><td>3</td><td>Functionally Impaired 25%, 50%, 100%</td><td>86%</td></tr>
+<tr><td>4</td><td>Structurally Unsound 25%, 50%, 100%</td><td>65%</td></tr>
+</tbody></table>
+<p class="content-line">No more than one condition level may be recorded at the same location; where two or more condition levels affect the footway surveyors are required to record the worse condition level.</p>
+<p class="content-line">Because the results from surveys carried out without recording lateral extent differ from surveys carried out with recording lateral extent, and because it is not possible to convert the results from one to the other within UKPMS as currently configured, local authorities are advised to adopt one or other approach consistently across the whole of their footway network.</p>
+<p class="content-line">The basic survey (without recording lateral extent) has been adopted as the standardised approach to report FNS results consistently with nationally-defined condition and performance measures.</p></section>
+<section class="content-section" id="section-7"><h2>4 Processing FNS in UKPMS</h2>
+<p class="content-line">From April 2010, processing of FNS surveys will be possible using Rules and Parameters version RP9.01 within UKPMS, to determine indicative need for treatments at a footway and network level and hence to report the results of FNS surveys When processing FNS data using the UKPMS Automatic Pass functionality it is recommended that;</p>
+<p class="content-line">1. Fixed Length Merging at a length of 100m is used.</p>
+<p class="content-line">2. The survey is not combined with other survey types.</p>
+<h3 class="secondary-heading">4.1 Generating UKPMS Condition Indices using FNS</h3><p class="content-line">The UKPMS processing logic requires Condition Indices to be defined as an input to the treatment selection process. In order to support processing of FNS using UKPMS, and to allow the treatment rules to be applied directly to the quantities of defect recorded, four condition indices have been defined with a direct, 1:1 mapping to the recorded defects (the four levels of footway condition). These are listed in <span class="caption-marker">Table 9.6</span>:</p>
+<p class="content-line"><span class="caption-marker">Table 9.6</span> UKPMS condition indices for FNS defects (condition levels) Condition Index Type Condition Index Type</p><table class="text-table"><tbody>
+<tr><td>Code</td><td>Description Text</td></tr>
+<tr><td>FNS1</td><td>FNS Condition Level 1</td></tr>
+<tr><td>FNS2</td><td>FNS Condition Level 2</td></tr>
+<tr><td>FNS3</td><td>FNS Condition Level 3</td></tr>
+<tr><td>FNS4</td><td>FNS Condition Level 4</td></tr>
+</tbody></table>
+<p class="content-line">The Overall Condition Index is the sum of FNS3 and FNS4 over the merged length.</p>
+<p class="content-line">Note that whilst it is strongly recommended that CVI or DVI data are not combined with FNS data for the same section/feature/XSP in a single processing run, in the event that this happens, the Overall Condition Index will take the highest value either as generated from FNS or from CVI/DVI.</p>
+<h3 class="secondary-heading">4.2 Identifying treatments using FNS</h3><p class="content-line">One of the main requirements for the FNS is that, in conjunction with UKPMS, it should support the identification of need for treatment, both at a network level and scheme level:</p>
+<p class="content-line">• At a network level to determine the need for future investment.</p>
+<p class="content-line">• At a scheme level as an input to an option appraisal or value management process to determine location and design.</p>
+<p class="content-line">Treatment identification rules have been defined within UKPMS Rules and Parameters version RP9.01, to determine:</p>
+<p class="content-line">1. The indicative treatment required.</p>
+<p class="content-line">2. The length or area to which that treatment applies.</p>
+<p class="content-line">3. The indicative cost associated with that treatment or scheme length.</p>
+<p class="content-line">The treatment selection rules that are available within UKPMS for application to FNS data allow it to be used to generate indicative generic treatments, and associated cost estimates. They are not detailed scheme designs and costs these must be developed outside UKPMS.</p>
+<p class="content-line">It is recommended that, when processing FNS data using UKPMS, the survey is not selected in combination with CVI and / or DVI surveys, but processed on its own with or without inventory as available.</p>
+<p class="content-line">The generic treatments that can be generated from FNS data and the pavements types that they can be applied to are set out in <span class="caption-marker">Table 9.6</span>.</p>
+<p class="content-line"><span class="caption-marker">Table 9.6</span> UKPMS generic treatments from FNS surveys Generic Treatment Applicable Pavement Types d s n u e e w o v t n a e o g P r n i a c m l k n k F n u c o t o C U i B l B Strengthening or Renewal</p>
+<p class="content-line">          Resurfacing</p>
+<p class="content-line">          Surface Treatment           Localised Treatment</p>
+<p class="content-line">          The UKPMS Rules and Parameters make use of Intervention Levels to specify the points at which the various condition indices, in combination, invoke treatments. These intervention levels can be varied by footway hierarchy. Table 9.7 shows the combinations of minimum intervention levels that apply for all levels within a footway hierarchy.</p>
+<p class="content-line">The provisional treatment selection rules to be applied to the FNS data to generate indicative generic treatments are set out in <span class="caption-marker">Table 9.7</span>. <span class="caption-marker">Table 9.7</span> also shows which surface construction types they apply to.</p>
+<p class="content-line">For the length under consideration each rule line is tested against the percentage of that length in each condition level. The rules are hierarchical, in that once a set of conditions is satisfied then a treatment is selected and no further consideration of the length in question takes place.</p>
+<p class="content-line">This is consistent with the current approach to treatment selection in UKPMS and can be relatively easily incorporated in the UKPMS rules and parameters, which also allows the variation of the rules by surface construction (pavement type).</p>
+<p class="content-line"><span class="caption-marker">Table 9.7</span> Generic treatment rules linked to intervention levels for FNS surveys Intervention Levels Applicable Pavement Types y y y Generic l l l</p><table class="text-table"><tbody>
+<tr><td>l</td><td>l</td><td>l</td></tr>
+<tr><td>a</td><td>a</td><td>a</td></tr>
+<tr><td>r</td><td>n</td><td>c</td></tr>
+</tbody></table>
+<p class="content-line">Treatment u o i t t e d c i s t h e u c u t n v r d n ) ) o d s d w a e t u n t S n e e e P F A o e ( u r r i i i m k r o ( a ( a n c p p k u g c n s n n a o m m t o i l l U U B F B C</p>
+<p class="content-line">4 3 I 2 I Strengthening ILF1</p>
+<p class="content-line">          or Renewal Strengthening ILF2 ILF3</p>
+<p class="content-line">          or Renewal Strengthening ILF4 ILF5 ILF6</p>
+<p class="content-line">          or Renewal Strengthening ILF7 ILF8 ILF9</p>
+<p class="content-line">          or Renewal Resurfacing ILF1</p>
+<p class="content-line">          0 Resurfacing ILF1 ILF1</p>
+<p class="content-line">         </p>
+<p class="content-line">1 2 Resurfacing ILF1 ILF14</p>
+<p class="content-line">          3 Resurfacing ILF1 ILF1</p>
+<p class="content-line">         </p>
+<p class="content-line">5 6 Resurfacing ILF1 ILF18</p>
+<p class="content-line">          7 Surface ILF1          </p><table class="text-table"><tbody>
+<tr><td>Treatment</td><td>9</td></tr>
+<tr><td>Surface</td><td>ILF2 ILF21</td></tr>
+</tbody></table>
+<p class="content-line">          Treatment 0 Localised ILF2</p>
+<p class="content-line">          Treatment 2 Localised ILF2</p>
+<p class="content-line">          Treatment 3 Table 9.8 shows the percentage length of footway with each condition values that apply for these intervention levels, depending upon the hierarchy category that a footway has been assigned to (if recorded with inventory) or to a section as a whole.</p>
+<p class="content-line"><span class="caption-marker">Table 9.8</span> Intervention levels for FNS surveys Intervention Condition Footway Hierarchy Category Treatment Level Category 1 and 2 3 4 1a ILF1 4 50% 55% 60% 65% Strengthening or Renewal ILF2 4 30% 30% 40% 45% Strengthening or Renewal</p><table class="text-table"><tbody>
+<tr><td>ILF3</td><td>3</td><td>30% 30% 40% 40%</td></tr>
+<tr><td>ILF4</td><td>4</td><td>30% 30% 101%* 101%* Strengthening</td></tr>
+</tbody></table>
+<p class="content-line">or Renewal</p><table class="text-table"><tbody>
+<tr><td>ILF5</td><td>3</td><td>25% 30% 101%* 101%*</td></tr>
+<tr><td>ILF6</td><td>2</td><td>20% 25% 101%* 101%*</td></tr>
+<tr><td>ILF7</td><td>4</td><td>30% 30% 101%* 101%* Strengthening</td></tr>
+</tbody></table>
+<p class="content-line">or Renewal</p><table class="text-table"><tbody>
+<tr><td>ILF8</td><td>3</td><td>20% 20% 101%* 101%*</td></tr>
+<tr><td>ILF9</td><td>2</td><td>35% 35% 101%* 101%*</td></tr>
+<tr><td>ILF10</td><td>3</td><td>60% 60% 65% 65% Resurfacing</td></tr>
+</tbody></table>
+<p class="content-line">ILF11 4 5% 5% 5% 5% Resurfacing</p><table class="text-table"><tbody>
+<tr><td>ILF12</td><td>3</td><td>50% 50% 55% 55%</td></tr>
+<tr><td>ILF13</td><td>3</td><td>50% 50% 101%* 101%* Resurfacing</td></tr>
+<tr><td>ILF14</td><td>2</td><td>20% 20% 101%* 101%*</td></tr>
+<tr><td>ILF15</td><td>4</td><td>20% 20% 20% 20% Resurfacing</td></tr>
+<tr><td>ILF16</td><td>3</td><td>40% 40% 45% 45%</td></tr>
+<tr><td>ILF17</td><td>3</td><td>40% 40% 101%* 101%* Resurfacing</td></tr>
+<tr><td>ILF18</td><td>2</td><td>45% 45% 101%* 101%*</td></tr>
+<tr><td>ILF19</td><td>3</td><td>101%* 45% 50% 50% Surface</td></tr>
+</tbody></table>
+<p class="content-line">Treatment ILF20 3 101%* 35% 101%* 101%* Surface Treatment</p><table class="text-table"><tbody>
+<tr><td>ILF21</td><td>2</td><td>101%* 15% 101%* 101%*</td></tr>
+<tr><td>ILF22</td><td>4</td><td>20% 20% 30% 30% Localised</td></tr>
+</tbody></table>
+<p class="content-line">Treatment ILD23 3 30% 30% 35% 35% Localised Treatment *Notes:</p>
+<p class="content-line">a. Where all values for an intervention level are set to 101% for a particular hierarchy, this ensures that the associated treatment is never invoked.</p>
+<p class="content-line">This is used to ensure that Aesthetic Impairment has no role in treatment selection on Hierarchy 3 and 4 footways. (The treatment selection rules are also set so that Aesthetic Impairment can never invoke a treatment without other condition categories also being present within the same treatment length).</p>
+<p class="content-line">b. If a particular treatment is not used for a particular pavement type for all hierarchies then that treatment does not appear in the treatment rules for that pavement type Condition Level 2 (Aesthetically Impaired) does not generate a treatment requirement on its own. On Hierarchy 1a, 1 and 2 footways, Aesthetic Impairment can generate treatments in combination with other condition levels. There is wide variation in the extent to which authorities carry out maintenance to address visual attractiveness of the street, and the treatment choices that they would apply differ widely, and potentially encompass improvement schemes that go far beyond maintenance.</p>
+<p class="content-line">The same treatment rules apply to the basic survey and to the enhanced variants of the survey.</p>
+<h3 class="secondary-heading">4.3 Treatment Costs</h3><p class="content-line">UKPMS provides a mechanism for determining indicative costs based upon simple unit rates. These cost rates are not provided as part of the UKPMS Rules and Parameters, but have to be populated by users, to reflect local circumstances and contract schedules of rates that apply. The application of different treatment cost rates allows for the actual treatment specification in different locations as this would vary considerably within each generic treatment.</p>
+<p class="content-line">If users have footway inventory data loaded, then the cost rates will be more accurate, as they will be based upon a more detailed assessment of the areas to be treated, and can reflect the type of footway construction.</p></section>
+<section class="content-section" id="section-8"><h2>5 Using the FNS for Reporting Performance</h2>
+<h3 class="secondary-heading">5.1 Footway condition</h3><p class="content-line">All versions of the FNS support reporting the percentages of the network in each condition level, using simple ad-hoc reporting tools.</p>
+<p class="content-line">These are NOT defined within UKPMS, and must be specified by the User, or by the PMS supplier on behalf of the User.</p>
+<h3 class="secondary-heading">5.2 Survey length and maintenance need</h3><p class="content-line">For the purposes of defining a single standard report within UKPMS for the first implementation of the survey, the FCMG has decided that this should focus on “need for maintenance”.</p>
+<p class="content-line">UKPMS Technical Note 47 describes the performance reporting that is available within UKPMS for the FNS.</p>
+<p class="content-line">There are two related reports;</p>
+<p class="content-line">• the first gives details of the length of FNS survey, within financial years, and</p>
+<p class="content-line">• the second gives a breakdown of maintenance need based upon the FNS survey data.</p>
+<p class="content-line">The “headline measure” is the percentage of the surveyed length of footway requiring major maintenance (Strengthening or Renewal or Resurfacing) as determined by the default treatment selection rules within UKPMS.</p>
+<p class="content-line">It is assumed that the FNS data included in the selection criteria for the automatic pass run for the report is representative of the condition of the footway network as a whole. Users who wish to report on trends in footway condition will need to ensure a sufficiently large, representative proportion of the footway network is surveyed at sufficient frequency to support this requirement.</p>
+<p class="content-line">The report has been designed so that it can be run without using inventory. If inventory is used then different (more accurate) figures will be obtained for the treatment lengths.</p>
+<h3 class="secondary-heading">5.3 Processing and Reporting Requirements</h3><p class="content-line">There is no specific requirement regarding the extent of the footway network to be covered by FNS or any restriction on the use of survey data from previous years. Users will determine their data requirements for the automatic pass used to produce the report. The report itself will indicate the extent of the network that it reports upon and the distribution of ages of the condition data.</p>
+<h3 class="secondary-heading">5.3.1 Automatic pass parameters</h3><p class="content-line">The treatment rules are intended to use merge method 1 (Fixed intervals) with the interval set to 100m. However, other merge methods may also be suitable and some advanced users may wish to investigate or experiment with other settings.</p>
+<p class="content-line">Users are advised to run the report using only FNS data, and other survey types should not be included in the Automatic Pass used to produce the report.</p>
+<p class="content-line">For the purposes of producing the performance report, the most recent FNS survey data will be used within the survey time window selected. Users are recommended to set this to include data from the previous two years, although users can include older data if they feel that this is representative of their footway network condition when setting the survey time window.</p>
+<p class="content-line">If a footway inventory is available users are advised to set the Automatic Pass used to generate the report to make use of the inventory data. However, the report can also be run without inventory using the “default” settings:</p>
+<p class="content-line">• Merge method: 1. (100m fixed intervals)</p>
+<p class="content-line">• Survey Type: FNS only 5.3.2 Identification of Lengths and Sections within Hierarchies The report has been designed so that it can be run without using inventory. If inventory is used then different (more accurate) figures will be obtained for the treatment lengths.</p>
+<p class="content-line">UKPMS provides for the allocation of footway hierarchy at two levels</p>
+<p class="content-line">• a “default” hierarchy for the whole section and</p>
+<p class="content-line">• a more detailed hierarchy linked to inventory (which allows the different characteristics of footways within a section to be accounted individually).</p>
+<p class="content-line">In order to use the report all sections must be allocated to a footway hierarchy category at the section level. Sections with no footways should have the section footway hierarchy category set to ‘ND’ (Not Defined).</p>
+<p class="content-line">Any section with a footway on one or both sides should have the section footway hierarchy set to the highest category of any footway present within the section. (Note that where footway inventory data has been recorded this may be used to help to provide information to populate the section footway hierarchy.) 5.4 Mapping maintenance need Whilst it is not part of the standard UKPMS functionality, it is intended that the treatment need could be mapped to complement the network report; such an indicator would represent treatments with colour-coded thematic mapping using a GIS or map-based reporting functionality.</p>
+<p class="content-line">The proposed presentation is to colour-code UKPMS Generic Treatments for treatment lengths as follows:</p>
+<p class="content-line">1. Structural Treatment = Red</p>
+<p class="content-line">2. Surface Replacement Treatment = Amber</p>
+<p class="content-line">3. Surface Treatment or Localised Treatment = Yellow</p>
+<p class="content-line">4. No Treatment = Green 5.5 Comparing results from basic and enhanced surveys Users should be aware that the results from the basic FNS survey and the FNS survey enhanced by the lateral extent of defect are NOT equivalent. Neither are they directly comparable.</p>
+<p class="content-line">This is because they adopt different approximations to the extent of defects, in particular the category 4 defect, Structurally Unsound, and the category 3 defect, Functionally Impaired.</p>
+<p class="content-line">It is intended that this issue will be investigated further by the FCMG over coming months which may lead to revised specifications for the FNS.</p>
+<p class="content-line">Although the FNS is a length based survey, including the lateral extent of defect converts the results to an area basis.</p>
+<p class="content-line">In the basic survey the reported lengths are converted as follows:</p>
+<p class="content-line">• Length of structurally unsound reported as 65% of observed length</p>
+<p class="content-line">• Length of functionally impaired reported as 86% of observed length</p>
+<p class="content-line">• Length of aesthetically impaired reported as 100% of observed length)</p>
+<p class="content-line">• Length of as new reported as 100% of observed length.</p>
+<p class="content-line">In the enhanced survey with lateral extent, observed lengths are reported as areas, as follows:</p>
+<p class="content-line">• Length of structurally unsound reported as either 25%, 50% or 100% (lateral extent)</p>
+<p class="content-line">• Length of functionally impaired reported as either 25%, 50% or 100% (lateral extent)</p>
+<p class="content-line">• Length of aesthetically impaired reported as 100% (lateral extent)</p>
+<p class="content-line">• Length of as new reported as 100% (lateral extent) By using lateral extents, the percentage length of defective footway is, in effect, being converted to a percentage area of defective footway for calculation purposes. By using default extents for the basic survey, the percentage lengths are also being converted to percentage areas, but with different lateral extents.</p>
+<p class="content-line">Therefore the calculated results (both the percentage lengths of the footway in each condition bands, and the treatment lengths) will differ between the two methods.</p>
+<p class="content-line">For example, using the basic FNS survey, even if an inspector reports the full length of a section in condition level 4, the quantity reported to UKPMS will only be 65% of that and similarly, even if the inspector reports the full length of a section in condition level 3, the quantity reported to UKPMS will only be 86% of that. (See <span class="caption-marker">Table 9.5</span> – default extents). Whereas, using the enhanced survey with lateral extent, it is theoretically possible for there to be more than 65% coverage of condition level 4, or more than 86% of condition level 3.</p>
+<p class="content-line">In practice, if a length of footway is in condition 4, but with lateral extent of only 25%, it will be reported as such under the enhanced survey (i.e. 25%), but reported as 67% under the basic survey.</p>
+<p class="content-line">TfL has provided some sample FNS data with lateral extent, which has been processed as if it were data from a basic survey (i.e. without the lateral extent, using default values) and with the lateral extents.</p>
+<p class="content-line"><span class="caption-marker">Table 9.9</span> Treatment requirements, TfL data, basic survey method (default extents) Footway hierarchy level</p><table class="text-table"><tbody>
+<tr><td>Treatment</td><td>1 &amp; 1a</td><td>2</td><td>3</td><td>4</td></tr>
+<tr><td>Strengthening</td><td>8%</td><td>3%</td><td>1%</td><td>0%</td></tr>
+<tr><td>Resurfacing</td><td>4%</td><td>4%</td><td>1%</td><td>1%</td></tr>
+<tr><td>Surface Treatment</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Localised</td><td>31%</td><td>36%</td><td>24%</td><td>26%</td></tr>
+<tr><td>No Treatment</td><td>57%</td><td>57%</td><td>73%</td><td>73%</td></tr>
+</tbody></table>
+<p class="content-line">Table 9.9 shows the results from treating the data as if they were from a basic survey, Table 9.10 shows the results from treating the data as if they were from and enhanced survey. Because there is no surface type information, the rules require that the “surface treatment” option be excluded.</p>
+<p class="content-line"><span class="caption-marker">Table 9.10</span> Treatment requirements, TfL data, enhanced (with lateral extent) survey method Footway hierarchy level</p><table class="text-table"><tbody>
+<tr><td>Treatment</td><td>1 &amp; 1a</td><td>2</td><td>3</td><td>4</td></tr>
+<tr><td>Strengthening</td><td>4%</td><td>3%</td><td>1%</td><td>1%</td></tr>
+<tr><td>Resurfacing</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Surface Treatment</td><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr>
+<tr><td>Localised</td><td>27%</td><td>28%</td><td>12%</td><td>12%</td></tr>
+<tr><td>No Treatment</td><td>69%</td><td>69%</td><td>86%</td><td>86%</td></tr>
+</tbody></table>
+<p class="content-line">The footway condition report is based on the percentage length (actually percentage area) of footway requiring Strengthening (or Renewal) or Resurfacing.</p>
+<p class="content-line">The two different survey methods produce different results on this sample data, shown in <span class="caption-marker">Table 9.11</span>.</p>
+<p class="content-line"><span class="caption-marker">Table 9.11</span> Comparing the headline measure between the two different survey methods Footway hierarchy level</p><table class="text-table"><tbody>
+<tr><td>Survey method</td><td>1 &amp; 1a</td><td>2</td><td>3</td><td>4</td></tr>
+<tr><td>Basic (default)</td><td>12%</td><td>7%</td><td>2%</td><td>1%</td></tr>
+<tr><td>Enhanced (extent)</td><td>4%</td><td>3%</td><td>1%</td><td>1%</td></tr>
+</tbody></table>
+<h3 class="secondary-heading">5.6 Comparing results on different sections</h3><p class="content-line">Users should be aware that the currently specified treatment rules produce some inconsistencies in certain circumstances. Some of these inconsistencies arise from the way that the basic survey data are loaded using default “extents”, some of the inconsistencies arise from the way in which the different treatment levels have been specified.</p>
+<p class="content-line">It would be reasonable to expect that when the condition of a footway worsens (as measured by the FNS survey) the treatment would always become more severe. Instead, the rules designed for FNS sometimes generate a less severe (or even, in some cases, no) treatment for worsening condition.</p>
+<p class="content-line">This means that sometimes a length of footway which is apparently in worse condition may receive a less intense treatment than a footway which is apparently in better condition. It also means (in theory) that sometimes a length of footway which deteriorates with time may initially have a more intense treatment than subsequently.</p>
+<p class="content-line">It is intended that these issues will be investigated further by the FCMG over coming months which may lead to revised treatment rules in UKPMS for the FNS.</p>
+<h3 class="secondary-heading">5.6.1 Investigation 1 – changing proportions of defects</h3><p class="content-line">A simple scenario can be used to illustrate the effect of changing proportions of defects.</p>
+<p class="content-line">Suppose that FNS data is collected for a 100m footway length and that the data consists only of SU, FI and AN (i.e. for the purpose of this analysis AI – condition level 2 is assumed not to be present on this footway).</p>
+<p class="content-line">One way of illustrating the effect of changing proportions of defects is to consider the total length of deterioration along the footway (i.e. the sum of SU and FI) and the SU length. We would expect that the following two principles would be respected:</p>
+<p class="content-line">• As the total length of deterioration increases (while holding the SU length constant), the treatment should not become less severe.</p>
+<p class="content-line">• As the SU length increases (while holding the total length of deterioration constant), the treatment should not become less severe.</p>
+<p class="content-line">Figure 9.1 shows the results of an analysis of the treatment rules for footway hierarchy category 1 &amp; 1a. The vertical axis gives the SU length (condition level 4; structurally unsound) from 0 to 100, and the horizontal axis gives the total length of deterioration (structurally unsound + functionally impaired) from 0 to 100. The colour indicates the treatment generated for that combination, using the key in <span class="caption-marker">table 9.12</span>.</p>
+<p class="content-line"><span class="caption-marker">Table 9.12</span> Key for <span class="caption-marker">figure 9.1</span> Colour Treatment Strengthening or renewal Resurfacing Localised treatment No treatment Not applicable <span class="caption-marker">Figure 9.1</span> Footway treatments for hierarchy category 1 &amp; 1a The main points can be explored with reference to <span class="caption-marker">Figure 9.1</span> which gives the treatments generated for 100m of footway depending on the total length of SU and FI, and the length of SU.</p>
+<p class="content-line">For any horizontal line (i.e. parallel to the total length axis) the treatments always increase as the total length increases (for a fixed length of SU). This respects the first principle given above.</p>
+<p class="content-line">However, the second principle is not respected as the behaviour for vertical lines (parallel to the SU length axis) illustrates. This shows that when holding the total length at a fixed value while increasing the SU length, there are many situations where the treatment decreases rather than increases. For example, if the total length is 50m, then if it is all made up of FI, the treatment is ‘Localised treatment’; but as the length of SU increases the line moves into the Green part of the graph (No treatment) before returning to ‘Localised treatment’.</p>
+<p class="content-line">Towards the right-hand-side of the figure these problems are more pronounced. For example if the Total Length is 85m then the treatments change as given in <span class="caption-marker">Table 9.13</span>.</p>
+<p class="content-line caption"><span class="caption-marker">Table 9.13</span> Treatments when Total Length is 85m</p><table class="text-table"><tbody>
+<tr><td>Length of SU</td><td>Treatment</td></tr>
+<tr><td>0m to 26m</td><td>Resurfacing</td></tr>
+<tr><td>27m to 30m</td><td>Localised treatment</td></tr>
+<tr><td>31m to 38m</td><td>Resurfacing</td></tr>
+<tr><td>39m to 46m</td><td>Localised treatment</td></tr>
+<tr><td>47m to 50m</td><td>Strengthening</td></tr>
+<tr><td>51m to 76m</td><td>Localised treatment</td></tr>
+<tr><td>77m to 85m</td><td>Strengthening</td></tr>
+</tbody></table>
+<p class="content-line">It is also possible to identify areas of the graph where a small change in the FNS data leads to a large change in the treatment triggered often in a counter intuitive way. For example, when the total length is 67m with 8m SU within that (i.e. 8m SU and 59m FI) then the treatment is Resurfacing, but when the total length is 64m with 30m SU (i.e. 30m SU and 34m FI) then there is ‘No Treatment’.</p>
+<p class="content-line">The above analysis shows that there are some anomalies with the treatment rules for the basic survey. One reason for the anomalies is that the default extent for SU is only 65% as compared with the default extent for FI of 86%.</p>
+<p class="content-line">If an SU defect and an FI defect each have the same length, the area of the FI defect will be greater, due to the extent code (which is effectively the width).</p>
+<p class="content-line">The treatment rules are applied to the area of deterioration and so if a length of deterioration is switched from FI to SU the area will decrease and hence the treatment triggered may be lesser.</p>
+<h3 class="secondary-heading">5.6.2 Investigation 2 – changing footway condition</h3><p class="content-line">A simple scenario can be used to illustrate the effect of footway condition changing over time.</p>
+<p class="content-line">Figure 9.1 shows the indicative treatment for differing quantities of condition level 4 (structurally unsound) and condition level 3 (functionally impaired) footway.</p>
+<p class="content-line">For the basic survey method, there cannot be more than 65% SU or 86% FI in total extent. Therefore only the area below and to the left of the diagonal dashed line is relevant.</p>
+<p class="content-line">Figure 9.1 shows three dashed arrows, labelled, A, B and C.</p>
+<p class="content-line">Each could be considered to correspond to a length of footway where the condition is changing over time.</p>
+<p class="content-line">100% Category 1 &amp; 1a TREATMENT NONE d LOCALISED n u DEPENDS on AI o s A RESURFACING n U STRENGTHENING y l l a r u t c u C r t S B 0% 0% Functionally Impaired 100% <span class="caption-marker">Figure 9.1</span> FNS treatment rules – category 1 &amp; 1a footways Case A is a length of footway with a small and unchanging amount of functionally impaired surface, and a steadily increasing amount of structurally unsound surface. At a low value of SU, there are insufficient defects to generate a treatment. As the amount of SU increases, the appropriate treatment is first localised (presumably patching) and then strengthening or renewal.</p>
+<p class="content-line">Case B is a length of footway with a small and unchanging amount of structurally unsound surface, and a steadily increasing amount of functionally impaired surface. At a low level of FI, there are insufficient defects to generate a treatment. As the amount of FI increases, the appropriate treatment is first localised (presumably local surface patching) and then resurfacing.</p>
+<p class="content-line">Case C is a length of footway where both the amount of structurally unsound surface and the length of functionally impaired surface is increasing over time.</p>
+<p class="content-line">In this case, at low values of SU and FI, no treatment is required, as the amounts increase localised treatment is required, and eventually either strengthening/renewal or resurfacing, depending on the balance between SU and FI.</p>
+<p class="content-line">100% Category 1 &amp; 1a TREATMENT NONE d LOCALISED n u DEPENDS on AI o s RESURFACING n U STRENGTHENING y l l a r u t c u D E r t S 0% 0% Functionally Impaired 100% <span class="caption-marker">Figure 9.2</span> FNS treatment rules – category 1 &amp; 1a footways However, there is also the case where the length of FI is turning into SU. This can be illustrated by cases D &amp; E (shown in <span class="caption-marker">Figure 9.2</span>).</p>
+<p class="content-line">In case D, the length of functionally impaired surface is deteriorating to structurally unsound, whilst the remaining surface is not deteriorating. An example could be where the surface was of two different ages – perhaps part having been renewed recently, and the other having not been bad enough for renewal, approaching the end of its useful life.</p>
+<p class="content-line">In Case D, the present rules create an anomaly that, as the condition worsens, the treatment changes from resurfacing to localised treatment, before returning (eventually) to strengthening or renewal. This is anomalous.</p>
+<p class="content-line">Whereas, in case E, assuming that as some of the functionally impaired footway surface deteriorates to structurally unsound, other lengths deteriorate from aesthetically impaired to functionally impaired, the treatment changes directly from resurfacing to strengthening/renewal.</p>
+<p class="content-line">100% Category 1 &amp; 1a TREATMENT NONE d e LOCALISED r i DEPENDS on SU a p m RESURFACING I y l l a n o i t c n u F 0% 0% Aesthetically Impaired 100% <span class="caption-marker">Figure 9.3</span> FNS treatment rules – category 1 &amp; 1a footways Figure 9.3 shows the indicative treatment for differing quantities of condition level 3 (functionally impaired) and condition level 2 (aesthetically impaired ) footway.</p></section>
+<section class="content-section" id="section-9"><h2>6 Accreditation to Support FNS</h2>
+<p class="content-line">UKPMS provides two accreditation mechanisms for promoting the quality of visual survey data;</p>
+<p class="content-line">1. The Inspector Accreditation Scheme</p>
+<p class="content-line">2. Accreditation of Data Capture Software The Inspector Accreditation Scheme focuses on the practical aspects of the survey as well as confirming that inspectors can understand the defect definitions, as described in the UKPMS User Manual, and can identify defects from photographs.</p>
+<p class="content-line">The aim of DCD Accreditation is to ensure that hand held data capture software collects the survey in a consistent way, and that the outputs generated conform to the HMDIF standard for loading to UKPMS. Note that the test does not cover the quality or efficiency of the software.</p>
+<p class="content-line">The FNS has now been incorporated within these two accreditation processes, in addition to CVI and DVI.</p></section>
+<section class="content-section" id="section-10"><h2>7 Frequently Asked Questions</h2>
+<p class="content-line">Q1. Can FNS Surveys be carried out from a moving vehicle?</p>
+<p class="content-line">No.</p>
+<p class="content-line">Q2. Should Kerbs be collected with a FNS Survey?</p>
+<p class="content-line">Kerb defects are not included in the FNS, except to the extent to which they form part of the walking surface of a footway, in which case they would be considered as part of the assessment of that footway.</p>
+<p class="content-line">Q3. What is the minimum defect length to be recorded?</p>
+<p class="content-line">1m, if a defect exists within 1m then the surveyor should keep the defect running.</p>
+<p class="content-line">Q4. What are the requirements for audit on a FNS Survey?</p>
+<p class="content-line">Auditing should be carried out in accordance with Chapter 4 Quality Assurance and Audit of Volume 2 of this UKPMS User Manual.</p>
+<p class="content-line">The auditor should be accredited in accordance with Chapter 2 Inspector Accreditation of Volume 2 of this UKPMS User Manual.</p>
+<p class="content-line">Q5. Are grass verges included within a FNS Survey?</p>
+<p class="content-line">Grass Verges are not included in the standard FNS Survey, however a paved verge should be considered if it forms part of the footway surface.</p>
+<p class="content-line">Q6 For a linear defect, what is the maximum gap between defects to allow the defect to be kept running?</p>
+<p class="content-line">2m.</p></section>
+<section class="content-section" id="section-11"><h2>8 Detailed FNS Listing</h2>
+<p class="content-line">Footways (Unknown, Bituminous, Concrete, Flag and Block) DEFECT DEFINITION CODE RECORDED AS NOTES As New F(U,B,C,F,K)AN* Percentage defective: Equivalent to the existing ‘not Brand new footway, Recently reconstructed defective’ CVI &amp; DVI codes 100% One FNS defect must be running at all times Aesthetically Impaired F(U,B,C,F,K)AI* Percentage defective: No equivalent in other UKPMS Sound footways with patching, Modular surveys, used for asset management footways with sound bituminous patches, 100% and determining Service levels Modular footways with elements of different One FNS defect must be running at all colour/age/material, Faded bituminous materials times (especially coloured bituminous). Graffiti / Spray paint Functionally Impaired F(U,B,C,F,K)FI* Percentage defective: This defect is equivalent to DVI minor Cracked but level flags/blocks, Missing Filler defects Minor surface deterioration/fretting/fatting, Basic survey: 100% One FNS defect must be running at all Including the appearance of moss. Minor (optional) Enhanced survey: times cracking, minor scaling and moderate local 25, 50 &amp; 100% settlement/subsidence from 10 to 30mm Structurally Unsound Cracked and/or depressed flags or blocks F(U,B,C,F,K)SU* Percentage defective: This defect is equivalent to DVI major exceeding 13mm. defects Basic survey: 100% Depressed or missing blocks. One FNS defect must be running at all (optional) Enhanced survey:</p>
+<p class="content-line">Major fretting and potholing. times Major cracking, Major scaling, 25, 50 &amp; 100% Poor shape, severe local settlement/subsidence creating a difference in level greater than 30mm.</p>
+<p class="content-line">Trips exceeding 13mm * The second letter of the code denotes the construction Unknown (U), Bituminous (B), Concrete (C), Flag (F), Block (K) Verge (Unknown, Bituminous, Concrete, Flag and Block) DEFECT DEFINITION CODE RECORDED AS NOTES As New V(U,B,C,F,K)AN* Percentage defective: Equivalent to the existing ‘not Brand new footway, Recently reconstructed defective’ CVI &amp; DVI codes 100% One FNS defect must be running at all times Aesthetically Impaired V(U,B,C,F,K)AI* Percentage defective: No equivalent in other UKPMS Sound footways with patching, Modular surveys, used for asset management footways with sound bituminous patches, 100% and determining Service levels Modular footways with elements of different One FNS defect must be running at all colour/age/material, Faded bituminous materials times (especially coloured bituminous). Graffiti / Spray paint Functionally Impaired V(U,B,C,F,K)FI* Percentage defective: This defect is equivalent to DVI minor Cracked but level flags/blocks, Missing Filler defects Minor surface deterioration/fretting/fatting, Basic survey: 100% One FNS defect must be running at all Including the appearance of moss. Minor times cracking, minor scaling and moderate local (optional) Enhanced survey:</p>
+<p class="content-line">settlement/subsidence from 10 to 30mm 25, 50 &amp; 100% Structurally Unsound Cracked and/or depressed flags or blocks V(U,B,C,F,K)SU* Percentage defective: This defect is equivalent to DVI major exceeding 13mm. defects Basic survey: 100%</p><table class="text-table"><tbody>
+<tr><td>Depressed or missing blocks.</td><td>One FNS defect must be running at all</td></tr>
+<tr><td>Major fretting and potholing.</td><td>times</td></tr>
+</tbody></table>
+<p class="content-line">(optional) Enhanced survey:</p>
+<p class="content-line">Major cracking, Major scaling, 25, 50 &amp; 100% Poor shape, severe local settlement/subsidence creating a difference in level greater than 30mm.</p>
+<p class="content-line">Trips exceeding 13mm * The second letter of the code denotes the construction Unknown (U), Bituminous (B), Concrete (C), Flag (F), Block (K)</p></section>
+<section class="content-section" id="section-12"><h2>9 FNS Defect Definitions and Photographs</h2><p class="defect-reference-intro">Defect names, codes and descriptions are taken from <strong>Tables and Structure.xlsx</strong>, grouped by inventory and construction. The original chapter material, including recording guidance and figure references, is retained below.</p><section class="defect-group"><h3>Footway - Bituminous</h3><div class="defect-table-wrap"><table class="defect-table"><thead><tr><th scope="col">Defect name</th><th scope="col">Code</th><th scope="col">Description</th></tr></thead><tbody><tr><td class="defect-name">Functionally Impaired</td><td><code class="defect-code">FBFI</code></td><td class="defect-description">Minor surface deterioration/fretting/fatting Including the appearance of moss. Minor cracking and moderate local settlement/subsidence from 10-30mm.</td></tr><tr><td class="defect-name">Structurally Unsound</td><td><code class="defect-code">FBSU</code></td><td class="defect-description">Major fretting and potholing. Major cracking Poor shape severe local settlement/subsidence creating a difference in level &gt;30mm. Trips &gt;13mm.</td></tr><tr><td class="defect-name">Aesthetically Impaired</td><td><code class="defect-code">FBAI</code></td><td class="defect-description">Sound footways with patching Faded bituminous materials (especially coloured bituminous)). Graffiti/ Spray-paint.</td></tr><tr><td class="defect-name">As New</td><td><code class="defect-code">FBAN</code></td><td class="defect-description">Brand new footway Recently reconstructed.</td></tr></tbody></table></div></section><section class="defect-group"><h3>Footway - Block</h3><div class="defect-table-wrap"><table class="defect-table"><thead><tr><th scope="col">Defect name</th><th scope="col">Code</th><th scope="col">Description</th></tr></thead><tbody><tr><td class="defect-name">Structurally Unsound</td><td><code class="defect-code">FKSU</code></td><td class="defect-description">Blocks with depressions &gt;13mm Missing blocks. Trips &gt;13mm.</td></tr><tr><td class="defect-name">Functionally Impaired</td><td><code class="defect-code">FKFI</code></td><td class="defect-description">Cracked but level blocks Missing Filler or the appearance of moss.</td></tr><tr><td class="defect-name">Aesthetically Impaired</td><td><code class="defect-code">FKAI</code></td><td class="defect-description">Modular footways with sound bituminous patches Modular footways with elements of different colour/age/material. Graffiti/ Spray-paint.</td></tr><tr><td class="defect-name">As New</td><td><code class="defect-code">FKAN</code></td><td class="defect-description">Brand new footway Recently reconstructed.</td></tr></tbody></table></div></section><section class="defect-group"><h3>Footway - Concrete</h3><div class="defect-table-wrap"><table class="defect-table"><thead><tr><th scope="col">Defect name</th><th scope="col">Code</th><th scope="col">Description</th></tr></thead><tbody><tr><td class="defect-name">Structurally Unsound</td><td><code class="defect-code">FCSU</code></td><td class="defect-description">Major cracking Major scaling Poor shape severe local settlement/subsidence creating a difference in level &gt;30mm. Trips &gt;13mm.</td></tr><tr><td class="defect-name">Functionally Impaired</td><td><code class="defect-code">FCFI</code></td><td class="defect-description">Minor surface deterioration/fretting/fatting Including the appearance of moss. Minor cracking minor scaling and moderate local settlement/subsidence from 10-30mm.</td></tr><tr><td class="defect-name">Aesthetically Impaired</td><td><code class="defect-code">FCAI</code></td><td class="defect-description">Sound footways with patching. Graffiti/ Spray-paint.</td></tr><tr><td class="defect-name">As New</td><td><code class="defect-code">FCAN</code></td><td class="defect-description">Brand new footway Recently reconstructed.</td></tr></tbody></table></div></section><section class="defect-group"><h3>Footway - Flagged</h3><div class="defect-table-wrap"><table class="defect-table"><thead><tr><th scope="col">Defect name</th><th scope="col">Code</th><th scope="col">Description</th></tr></thead><tbody><tr><td class="defect-name">Structurally Unsound</td><td><code class="defect-code">FFSU</code></td><td class="defect-description">Flags with depressions &gt;13mm. Trips &gt;13mm.</td></tr><tr><td class="defect-name">Functionally Impaired</td><td><code class="defect-code">FFFI</code></td><td class="defect-description">Cracked but level flags or the appearance of moss.</td></tr><tr><td class="defect-name">Aesthetically Impaired</td><td><code class="defect-code">FFAI</code></td><td class="defect-description">Modular footways with sound bituminous patches Modular footways with elements of different colour/age/material. Graffiti/ Spray-paint.</td></tr><tr><td class="defect-name">As New</td><td><code class="defect-code">FFAN</code></td><td class="defect-description">Brand new footway Recently reconstructed.</td></tr></tbody></table></div></section><section class="defect-group"><h3>Cycletrack - Bituminous</h3><div class="defect-table-wrap"><table class="defect-table"><thead><tr><th scope="col">Defect name</th><th scope="col">Code</th><th scope="col">Description</th></tr></thead><tbody><tr><td class="defect-name">Structurally Unsound</td><td><code class="defect-code">YBSU</code></td><td class="defect-description">Major fretting and potholing. Major cracking Poor shape severe local settlement/subsidence creating a difference in level &gt;30mm. Trips &gt;13mm.</td></tr><tr><td class="defect-name">Functionally Impaired</td><td><code class="defect-code">YBFI</code></td><td class="defect-description">Minor surface deterioration/fretting/fatting Including the appearance of moss. Minor cracking and moderate local settlement/subsidence from 10-30mm.</td></tr><tr><td class="defect-name">Aesthetically Impaired</td><td><code class="defect-code">YBAI</code></td><td class="defect-description">Sound footways with patching Faded bituminous materials (especially coloured bituminous)). Graffiti/ Spray-paint.</td></tr><tr><td class="defect-name">As New</td><td><code class="defect-code">YBAN</code></td><td class="defect-description">Brand new footway Recently reconstructed.</td></tr></tbody></table></div></section><section class="defect-group"><h3>Cycletrack - Block</h3><div class="defect-table-wrap"><table class="defect-table"><thead><tr><th scope="col">Defect name</th><th scope="col">Code</th><th scope="col">Description</th></tr></thead><tbody><tr><td class="defect-name">Structurally Unsound</td><td><code class="defect-code">YKSU</code></td><td class="defect-description">Blocks with depressions &gt;13mm Missing blocks. Trips &gt;13mm.</td></tr><tr><td class="defect-name">Functionally Impaired</td><td><code class="defect-code">YKFI</code></td><td class="defect-description">Cracked but level blocks Missing Filler or the appearance of moss.</td></tr><tr><td class="defect-name">Aesthetically Impaired</td><td><code class="defect-code">YKAI</code></td><td class="defect-description">Modular footways with sound bituminous patches Modular footways with elements of different colour/age/material. Graffiti/ Spray-paint.</td></tr><tr><td class="defect-name">As New</td><td><code class="defect-code">YKAN</code></td><td class="defect-description">Brand new footway Recently reconstructed.</td></tr></tbody></table></div></section><section class="defect-group"><h3>Cycletrack - Concrete</h3><div class="defect-table-wrap"><table class="defect-table"><thead><tr><th scope="col">Defect name</th><th scope="col">Code</th><th scope="col">Description</th></tr></thead><tbody><tr><td class="defect-name">Structurally Unsound</td><td><code class="defect-code">YCSU</code></td><td class="defect-description">Major cracking Major scaling Poor shape severe local settlement/subsidence creating a difference in level &gt;30mm. Trips &gt;13mm.</td></tr><tr><td class="defect-name">Functionally Impaired</td><td><code class="defect-code">YCFI</code></td><td class="defect-description">Minor surface deterioration/fretting/fatting Including the appearance of moss. Minor cracking minor scaling and moderate local settlement/subsidence from 10-30mm.</td></tr><tr><td class="defect-name">Aesthetically Impaired</td><td><code class="defect-code">YCAI</code></td><td class="defect-description">Sound footways with patching. Graffiti/ Spray-paint.</td></tr><tr><td class="defect-name">As New</td><td><code class="defect-code">YCAN</code></td><td class="defect-description">Not Assessed</td></tr></tbody></table></div></section><section class="defect-group"><h3>Cycletrack - Flagged</h3><div class="defect-table-wrap"><table class="defect-table"><thead><tr><th scope="col">Defect name</th><th scope="col">Code</th><th scope="col">Description</th></tr></thead><tbody><tr><td class="defect-name">Structurally Unsound</td><td><code class="defect-code">YFSU</code></td><td class="defect-description">Flags with depressions &gt;13mm. Trips &gt;13mm.</td></tr><tr><td class="defect-name">Functionally Impaired</td><td><code class="defect-code">YFFI</code></td><td class="defect-description">Cracked but level flags or the appearance of moss.</td></tr><tr><td class="defect-name">Aesthetically Impaired</td><td><code class="defect-code">YFAI</code></td><td class="defect-description">Modular footways with sound bituminous patches Modular footways with elements of different colour/age/material. Graffiti/ Spray-paint.</td></tr><tr><td class="defect-name">As New</td><td><code class="defect-code">YFAN</code></td><td class="defect-description">Brand new footway Recently reconstructed.</td></tr></tbody></table></div></section><section class="defect-group"><h3>Verge - Bituminous</h3><div class="defect-table-wrap"><table class="defect-table"><thead><tr><th scope="col">Defect name</th><th scope="col">Code</th><th scope="col">Description</th></tr></thead><tbody><tr><td class="defect-name">Structurally Unsound</td><td><code class="defect-code">VBSU</code></td><td class="defect-description">Major fretting and potholing. Major cracking Poor shape severe local settlement/subsidence creating a difference in level &gt;30mm. Trips &gt;13mm.</td></tr><tr><td class="defect-name">Functionally Impaired</td><td><code class="defect-code">VBFI</code></td><td class="defect-description">Minor surface deterioration/fretting/fatting Including the appearance of moss. Minor cracking and moderate local settlement/subsidence from 10-30mm.</td></tr><tr><td class="defect-name">Aesthetically Impaired</td><td><code class="defect-code">VBAI</code></td><td class="defect-description">Sound footways with patching Faded bituminous materials (especially coloured bituminous)). Graffiti/ Spray-paint.</td></tr><tr><td class="defect-name">As New</td><td><code class="defect-code">VBAN</code></td><td class="defect-description">Brand new footway Recently reconstructed.</td></tr></tbody></table></div></section><section class="defect-group"><h3>Verge - Block</h3><div class="defect-table-wrap"><table class="defect-table"><thead><tr><th scope="col">Defect name</th><th scope="col">Code</th><th scope="col">Description</th></tr></thead><tbody><tr><td class="defect-name">Structurally Unsound</td><td><code class="defect-code">VKSU</code></td><td class="defect-description">Blocks with depressions &gt;13mm Missing blocks. Trips &gt;13mm.</td></tr><tr><td class="defect-name">Functionally Impaired</td><td><code class="defect-code">VKFI</code></td><td class="defect-description">Cracked but level blocks Missing Filler or the appearance of moss.</td></tr><tr><td class="defect-name">Aesthetically Impaired</td><td><code class="defect-code">VKAI</code></td><td class="defect-description">Modular footways with sound bituminous patches Modular footways with elements of different colour/age/material. Graffiti/ Spray-paint.</td></tr><tr><td class="defect-name">As New</td><td><code class="defect-code">VKAN</code></td><td class="defect-description">Brand new footway Recently reconstructed.</td></tr></tbody></table></div></section><section class="defect-group"><h3>Verge - Concrete</h3><div class="defect-table-wrap"><table class="defect-table"><thead><tr><th scope="col">Defect name</th><th scope="col">Code</th><th scope="col">Description</th></tr></thead><tbody><tr><td class="defect-name">Structurally Unsound</td><td><code class="defect-code">VCSU</code></td><td class="defect-description">Major cracking Major scaling Poor shape severe local settlement/subsidence creating a difference in level &gt;30mm. Trips &gt;13mm.</td></tr><tr><td class="defect-name">Functionally Impaired</td><td><code class="defect-code">VCFI</code></td><td class="defect-description">Minor surface deterioration/fretting/fatting Including the appearance of moss. Minor cracking minor scaling and moderate local settlement/subsidence from 10-30mm.</td></tr><tr><td class="defect-name">Aesthetically Impaired</td><td><code class="defect-code">VCAI</code></td><td class="defect-description">Sound footways with patching. Graffiti/ Spray-paint.</td></tr><tr><td class="defect-name">As New</td><td><code class="defect-code">VCAN</code></td><td class="defect-description">Not Assessed</td></tr></tbody></table></div></section><section class="defect-group"><h3>Verge - Flagged</h3><div class="defect-table-wrap"><table class="defect-table"><thead><tr><th scope="col">Defect name</th><th scope="col">Code</th><th scope="col">Description</th></tr></thead><tbody><tr><td class="defect-name">Structurally Unsound</td><td><code class="defect-code">VFSU</code></td><td class="defect-description">Flags with depressions &gt;13mm. Trips &gt;13mm.</td></tr><tr><td class="defect-name">Functionally Impaired</td><td><code class="defect-code">VFFI</code></td><td class="defect-description">Cracked but level flags or the appearance of moss.</td></tr><tr><td class="defect-name">Aesthetically Impaired</td><td><code class="defect-code">VFAI</code></td><td class="defect-description">Modular footways with sound bituminous patches Modular footways with elements of different colour/age/material. Graffiti/ Spray-paint.</td></tr><tr><td class="defect-name">As New</td><td><code class="defect-code">VFAN</code></td><td class="defect-description">Brand new footway Recently reconstructed.</td></tr></tbody></table></div></section><details class="source-details"><summary>Original chapter material, including definitions, notes and figure references</summary><div class="source-details-content">
+<p class="content-line">Footways (Unknown, Bituminous, Concrete, Flag &amp; Block) Defect Description As New Defect Code F(U,B,C,F,K)AN* * The second letter of the code denotes the construction Unknown (U), Bituminous (B), Concrete (C), Flag (F), Block (K) Recorded As Percentage Defectiveness (100%) (all surveys)</p><table class="text-table"><tbody>
+<tr><td>Definition</td><td>Brand new footway, Recently reconstructed</td></tr>
+<tr><td>Notes</td><td>Equivalent to the existing ‘not defective’ CVI &amp; DVI codes</td></tr>
+</tbody></table>
+<p class="content-line">One FNS defect must be running at all times Footways (Bituminous, Concrete, Flag &amp; Block) Defect Description Aesthetically Impaired Defect Code F(U,B,C,F,K)AI* * The second letter of the code denotes the construction Unknown (U), Bituminous (B), Concrete (C), Flag (F), Block (K) Recorded As Percentage Defectiveness (100%) (all surveys) Definition Sound footways with patching, Modular footways with sound bituminous patches, Modular footways with elements of different colour/age/material, Faded bituminous materials (especially coloured bituminous). Graffiti / Spray paint Notes No equivalent in other UKPMS surveys, used for asset management and determining Service levels One FNS defect must be running at all times Footways (Bituminous, Concrete, Flag &amp; Block) Defect Description Functionally Impaired Defect Code F(U,B,C,F,K)FI* * The second letter of the code denotes the construction Unknown (U), Bituminous (B), Concrete (C), Flag (F), Block (K) Recorded As: Basic survey Percentage Defectiveness (100%) Enhanced survey (Optional) Percentage Defectiveness (25, 50 &amp; 100%) Definition Cracked but level flags/blocks, Missing Filler Minor surface deterioration/fretting/fatting, Including the appearance of moss.</p>
+<p class="content-line">Minor cracking, minor scaling and moderate local settlement/subsidence from 10 to 30mm Notes This defect is equivalent to DVI minor defects One FNS defect must be running at all times Footways (Bituminous, Concrete, Flag &amp; Block) Defect Description Structurally Unsound Defect Code F(U,B,C,F,K)SU* * The second letter of the code denotes the construction Unknown (U), Bituminous (B), Concrete (C), Flag (F), Block (K) Recorded As: Basic survey Percentage Defectiveness (100%) Enhanced survey (Optional) Percentage Defectiveness (25, 50 &amp; 100%) Cracked and/or depressed flags or blocks exceeding 13mm.</p>
+<p class="content-line">Definition Depressed or missing blocks.</p>
+<p class="content-line">Major fretting and potholing: Major cracking, Major scaling, Poor shape, severe local settlement/subsidence creating a difference in level greater than 30mm.</p>
+<p class="content-line">Trips exceeding 13mm Notes This defect is equivalent to DVI major defects One FNS defect must be running at all times</p></div></details></section>
+<p class="original">Source: <a href="../09_FNS_UKPMS%20Manual_02_09v07.pdf">09_FNS_UKPMS Manual_02_09v07.pdf</a></p>
+</main></body></html>
