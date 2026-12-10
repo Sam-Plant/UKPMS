@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>UKPMS PDF Library</title>
+	<style>
+		:root { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #172033; background: #f3f6fb; }
+		* { box-sizing: border-box; }
+		body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 2rem 1rem; }
+		main { width: min(100%, 680px); padding: clamp(1.5rem, 5vw, 3rem); background: white; border: 1px solid #e1e7f0; border-radius: 16px; box-shadow: 0 12px 36px #17203312; }
+		h1 { margin: 0 0 .5rem; font-size: clamp(1.8rem, 5vw, 2.5rem); }
+		.intro, #status { color: #586579; }
+		.intro { margin: 0 0 1.5rem; }
+		ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; }
+		a { display: flex; align-items: center; gap: .8rem; padding: 1rem; border: 1px solid #e1e7f0; border-radius: 10px; color: #174ea6; text-decoration: none; overflow-wrap: anywhere; }
+		a:hover, a:focus-visible { background: #f2f7ff; border-color: #8ab4f8; }
+		.badge { display: grid; place-items: center; flex: 0 0 2.25rem; height: 2.5rem; border-radius: 6px; background: #fde9e7; color: #b3261e; font-size: .7rem; font-weight: 800; }
+		#status { margin: 1rem 0 0; }
+	</style>
+</head>
+<body>
+	<main>
+		<h1>UKPMS PDF Library</h1>
+		<p class="intro">Select a document to open or download it.</p>
+		<ul id="documents" aria-label="PDF documents"></ul>
+		<p id="status" role="status">Loading documents…</p>
+	</main>
+	<script>
+		const list = document.getElementById('documents');
+		const status = document.getElementById('status');
+
+		fetch('https://api.github.com/repos/Sam-Plant/UKPMS/contents')
+			.then(response => {
+				if (!response.ok) throw new Error('Unable to fetch repository contents');
+				return response.json();
+			})
+			.then(files => {
+				const pdfs = files
+					.filter(file => file.type === 'file' && file.name.toLowerCase().endsWith('.pdf'))
+					.sort((a, b) => a.name.localeCompare(b.name));
+
+				pdfs.forEach(file => {
+					const item = document.createElement('li');
+					const link = document.createElement('a');
+					const badge = document.createElement('span');
+					badge.className = 'badge';
+					badge.textContent = 'PDF';
+					badge.setAttribute('aria-hidden', 'true');
+					link.href = file.download_url;
+					link.append(badge, document.createTextNode(file.name));
+					item.append(link);
+					list.append(item);
+				});
+
+				status.textContent = `${pdfs.length} PDF document${pdfs.length === 1 ? '' : 's'} found.`;
+			})
+			.catch(() => { status.textContent = 'The document list could not be loaded.'; });
+	</script>
+</body>
+</html>
